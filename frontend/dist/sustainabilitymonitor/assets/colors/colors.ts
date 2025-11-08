@@ -1,0 +1,22 @@
+export const colors = {
+  darkBlue: '#28666e',
+  teal: '#218380',
+  sageGreen: '#7c9885',
+  forestGreen: '#3D805F',
+  deepGreen: '#155E3A',
+  darkForestGreen: '#053B20',
+  brightGreen: '#16E27A',
+  limeGreen: '#3cb43c',
+  mintGreen: '#94DEA5',
+  oliveGreen: '#a5c90f',
+  goldenYellow: '#ffb703',
+  slateGray: '#7b8a90',
+  steelBlue: '#5B7994',
+  denimBlue: '#3d5a80',
+  skyBlue: '#73d2de',
+  cerulean: '#219ebc',
+  lightBlue: '#98c1d9',
+  brightBlue: '#00a8e8',
+  royalBlue: '#3066be',
+  navyBlue: '#023D54'
+}

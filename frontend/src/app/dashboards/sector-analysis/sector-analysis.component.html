@@ -1,0 +1,90 @@
+<div class="scrollbar" id="style-1" width="99%" style="min-height: 100vh; padding: 1.5rem">
+  <h1>Sector Analysis</h1>
+
+  <!-- Controls -->
+  <!-- <div class="sectorDropdownLabel">
+    <label class="d-none d-md-block sectorLabel" for="sectorDropdown">Select Sector:</label>
+    <select id="sectorDropdown" class="sectorDropdown styled-select" [(ngModel)]="selectedSector"
+      (change)="onSectorSelect(selectedSector)" [ngClass]="{ 'placeholder-selected': !selectedSector }">
+      <option [ngValue]="null" disabled selected hidden>Select an Sector</option>
+      <option [ngValue]="null">All Sectors</option>
+      <option *ngFor="let sector of sectors" [ngValue]="sector">{{ sector }}</option>
+    </select>
+  </div> -->
+  <div class="sectorDropdownLabel"> 
+    <label for="sectorDropdown" class="sectorLabel">Select Sector:</label>
+    <mat-form-field appearance="outline" [ngClass]="'sectorDropdown'">
+      <mat-select
+        [(value)]="selectedSector"
+        (selectionChange)="onSectorSelect($event.value)"
+        (openedChange)="isSectorDropdownOpen = $event"
+        placeholder="Select a sector"
+        [disableOptionCentering]="true"
+      >
+        <mat-option [value]="null">All Sectors</mat-option>
+        <mat-option *ngFor="let sector of sectors" [value]="sector">{{ sector }}</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+  <div [ngClass]="{ 'controls': true, 'dropdown-shift': isSectorDropdownOpen }">
+    <div class="controls-wrapper" [ngClass]="{ 'dropdown-shift': isSectorDropdownOpen }">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="d-none d-md-block" for="sectorDropdown">Select Firm:</label>
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-select [formControl]="selectedCompanies1" placeholder="Select Firms" multiple
+              (selectionChange)="onSelectionChange(selectedCompanies1.value)" [disableOptionCentering]="true">
+              <mat-option *ngFor="let company of filteredCompanies1" [value]="company">
+                {{ company }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <!-- <select multiple id="selectedCompanies1" class="sectorDropdown styled-select styled-select-category"
+            [(ngModel)]="selectedCompanies1"
+          (ngModelChange)="onSelectionChange(selectedCompanies1.value)">
+            <option *ngFor="let company of filteredCompanies1" [value]="company">
+              {{ company }}
+            </option>
+          </select> -->
+        </div>
+
+        <div class="form-group">
+          <label class="d-none d-md-block" for="indicatorCategoryDropdown">Select Indicator Category:</label>
+          <select id="selectedIndicatorCategory" class="styled-select styled-select-category full-width"
+            [(ngModel)]="selectedIndicatorCategory" (change)="onIndicatorCategoryChange(selectedIndicatorCategory)"
+            [ngClass]="{ 'placeholder-selected': !selectedIndicatorCategory }">
+            <option [ngValue]="null" disabled selected hidden>Select an Indicator Category</option>
+            <option [ngValue]="'emissions'">Greenhouse Gas Emissions (tonnes)</option>
+            <option [ngValue]="'waste'">Waste Management (tonnes)</option>
+            <option [ngValue]="'water'">Water Management (m³)</option>
+            <option [ngValue]="'energy'">Energy Management (mwh)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="d-none d-md-block" for="indicator">Select Indicator:</label>
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-select [(value)]="selectedIndicator" (selectionChange)="onIndicatorChange()"
+              placeholder="Select an Indicator">
+              <mat-option *ngFor="let indicator of availableIndicators" [value]="indicator.field">
+                {{ indicator.label }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Chart Display -->
+  <div *ngIf="selectedCompanies1.value?.length && selectedIndicator; else noSelection">
+    <canvas baseChart [data]="chartData" [type]="chartType" [options]="chartOptions"></canvas>
+  </div>
+
+  <!-- No Selection -->
+  <ng-template #noSelection>
+    <p>Please select a company and an indicator to display the graph.</p>
+  </ng-template>
+</div>

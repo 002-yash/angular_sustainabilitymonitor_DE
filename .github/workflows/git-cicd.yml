@@ -1,0 +1,120 @@
+name: github-cicd
+
+on:
+  pull_request:
+    branches:
+      - main # Triggers on pull request to main
+  workflow_dispatch: # Allows manual trigger for deployment
+
+jobs:
+  build-and-test:
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18.20.5'
+
+      - name: Install dependencies
+        run: |
+          directories=(
+            "./backend"
+            "./frontend"
+          )
+          for dir in "${directories[@]}"; do
+            echo "Processing directory: $dir"
+            cd "$dir"
+            npm install --legacy-peer-deps
+            cd - # Go back to the previous directory
+          done
+
+  deploy-to-ec2:
+    runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'workflow_dispatch' }}
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Deploy to Server
+        uses: easingthemes/ssh-deploy@main
+        with:
+          SSH_PRIVATE_KEY: ${{ secrets.EC2_SSH_KEY }}
+          SOURCE: "./"
+          REMOTE_HOST: ${{ secrets.EC2_HOST }}
+          REMOTE_USER: ${{ secrets.USERNAME }}
+          TARGET: ${{ secrets.TARGET_DIR }}
+          ARGS: "--exclude='.git' --exclude='node_modules' --exclude='.github' --exclude='*.log' -v"
+            
+      - name: Executing remote ssh commands using ssh key
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          script: |
+            cd ${{ secrets.TARGET_DIR }}
+            echo "Exporting environment variables..."
+            export IS_IAM_AUTH=${{ secrets.IS_IAM_AUTH }}
+            export IAM_DB_USER=${{ secrets.IAM_DB_USER }}
+            export AWS_REGION=${{ secrets.AWS_REGION }}
+            export DB_USER=${{ secrets.DB_USER }}
+            export DB_HOST=${{ secrets.DB_HOST }}
+            export DB_NAME=${{ secrets.DB_NAME }}
+            export DB_PORT=5432
+            export NODE_ENV=production
+
+            echo "Installing backend dependencies..."
+            cd backend && npm install --legacy-peer-deps && cd ..
+
+            cd frontend
+            rm -rf node_modules package-lock.json
+            npm cache clean --force
+            
+            # Install everything including devDependencies
+            npm install --legacy-peer-deps --include=dev
+            
+            # Ensure Angular CLI & build tools are present            
+            # Verify build-angular actually exists
+            ls -lah node_modules/@angular-devkit/build-angular || { echo "build-angular missing!"; exit 1; }
+            
+            echo "Running Angular build..."
+            npx ng build --configuration production || { echo "Angular build failed"; exit 1; }
+
+
+            
+            if [ ! -d "dist/sustainabilitymonitor" ]; then
+              echo " Build folder not found after build!"
+              exit 1
+            fi
+            
+            echo " Build successful, copying files..."
+            sudo rm -rf /var/www/html/*
+            sudo cp -r dist/sustainabilitymonitor/* /var/www/html/
+
+
+
+            echo "Restarting backend..."
+            pm2 restart backend --update-env || { echo "Failed to restart backend!"; exit 1; }
+
+            echo "Restarting nginx..."
+            sudo systemctl restart nginx || { echo "Failed to restart nginx!"; exit 1; }
+            echo "Setting up PM2 log rotation..."
+            pm2 install pm2-logrotate || true
+            pm2 set pm2-logrotate:max_size 50M
+            pm2 set pm2-logrotate:retain 15
+            pm2 set pm2-logrotate:compress true
+            pm2 save
+
+            
+
+          
+            

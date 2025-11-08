@@ -1,0 +1,47 @@
+<div class="page-wrapper">
+  <app-fullscreen-spinner [loading]="loading"></app-fullscreen-spinner>
+
+  <ng-container *ngIf="!loading && firmDetails && firmReports">
+    <div class="whole-wrap">
+      <div class="container">
+        <div class="section-top-border">
+          <h3 class="mb-30 title_color">{{ firmDetails?.company_name }}</h3>
+          <div class="row">
+            <div class="col-md-3 image-container">
+              <img [src]="getLogo(firmDetails?.logo_link)" alt="Company Logo" class="img-fluid" />
+            </div>
+            <div class="col-md-9 mt-sm-20 left-align-p">
+              <p [innerHTML]="firmDetails?.company_description"></p>
+            </div>
+            <div class="col-md-12 text-center">
+              <a target="_blank" [href]="firmDetails?.company_url" class="genric-btn default circle arrow">
+                View more<span class="ti-arrow-right"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-top-border">
+          <h3 class="mb-30 title_color">PDF Reports</h3>
+          <div class="row mb-5">
+            <div class="grid-prod" *ngIf="firmReports.length > 0">
+              <div class="prod-grid" *ngFor="let report of firmReports">
+                <a [href]="getPDFLink(report)" target="_blank">
+                  <img src="/assets/img/pdf.png" alt="PDF Report" />
+                  <h6 class="mt-1">{{ _getReportsName(report) }}</h6>
+                </a>
+              </div>
+            </div>
+            <ng-container *ngIf="firmReports.length === 0">
+              <div class="col-md-12 text-center">
+                <h5 class="text-error text-danger">
+                  Oops, we currently have no PDF reports available for this firm. Check back later!
+                </h5>
+              </div>
+            </ng-container>
+          </div>
+        </div>
+      </div>
+    </div>
+  </ng-container>
+</div>

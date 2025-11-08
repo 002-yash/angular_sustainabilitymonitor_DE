@@ -1,0 +1,87 @@
+.container-folders {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.card-folders .card-header {
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.03);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.folder-container {
+    margin-bottom: 1.5rem;
+}
+
+.folder-button {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    color: #333;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.folder-icon-color {
+    color: #ffc107;
+    margin-right: 0.5rem;
+}
+
+.reports-list {
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+
+.report-item {
+    margin-bottom: 0.5rem;
+}
+
+.file-icon-color {
+    color: #007bff;
+    margin-right: 0.5rem;
+}
+
+.loading-text {
+    text-align: center;
+    font-size: 1.25rem;
+    color: #666;
+}
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+
+.pagination-button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.pagination-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.filter-container {
+    padding: 1rem;
+    text-align: center;
+}
+
+.filter-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+

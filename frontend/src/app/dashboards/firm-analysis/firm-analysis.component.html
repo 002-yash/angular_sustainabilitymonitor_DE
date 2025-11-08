@@ -1,0 +1,55 @@
+<div class="scrollbar" id="style-1" width="99%" style="min-height: 100vh; padding: 1.5rem">
+  <!-- Select Company -->
+  <div class="controls">
+    <input 
+         id="company"
+         type="text"
+         placeholder="Search companies..."
+         [formControl]="companyControl"
+         [matAutocomplete]="auto"
+         class="filter-input">
+  <mat-autocomplete #auto="matAutocomplete" (optionSelected)="onCompanySelected($event)">
+   <mat-option *ngFor="let company of filteredCompanies | async" [value]="company">
+        {{ company }}
+      </mat-option>
+  </mat-autocomplete>
+  </div>
+
+  <!-- Overview Section -->
+  <div *ngIf="selectedCompany" class="overview-container">
+    <h2>Overview for {{ selectedCompany }}</h2>
+    <div class="overview-content">
+      <div class="radial-progress" [style.background]="getConicGradient()">
+        <span class="progress-text">{{ reportedIndicators }} / {{ totalIndicators }}</span>
+      </div>
+      <div class="overview-details">
+        <p>
+          <strong>{{ reportedIndicators }}</strong> out of <strong>{{ totalIndicators }}</strong> indicators are
+          reported.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="selectedCompany && categoryList.length > 0; else noSelection">
+    <div class="grid-container">
+      <div class="tile" *ngFor="let category of categoryList">
+        <h2>{{ category.label }}</h2>
+        <canvas
+          *ngIf="chartData[category.name].datasets.length > 0"
+          baseChart
+          [data]="chartData[category.name]"
+          [type]="'bar'"
+          [options]="chartOptions[category.name]"
+        >
+        </canvas>
+        <p *ngIf="chartData[category.name].datasets.length === 0">No data available for this category.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- No Selection -->
+  <ng-template #noSelection>
+    <p>Please select a company to display the graphs.</p>
+  </ng-template>
+</div>

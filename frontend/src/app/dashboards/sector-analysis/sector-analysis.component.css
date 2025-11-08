@@ -1,0 +1,115 @@
+.chart-container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.controls label {
+    margin-right: 10px;
+}
+
+.controls select {
+    margin-right: 20px;
+}
+
+/* .dropdown-shift { */
+    /* margin-top: 200px; Adjust based on how much dropdown overlaps */
+  /* } */
+
+canvas {
+    display: block;
+    height: 300px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+}
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.sectorDropdown {
+    width: 915px;
+}
+
+.sectorDropdownLabel {
+    text-align: center;
+}
+
+.sectorLabel {
+    padding-right: 5px;
+}
+
+
+.styled-select {
+  appearance: none;
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+  border-radius: 4px;
+  padding: 15px 12px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #333;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.styled-select:hover{
+border-color: black;
+}
+
+.styled-select:focus {
+  border-color: #3f51b5; /* Material blue */
+  box-shadow: 0 0 0 2px rgba(63, 81, 181, 0.2);
+}
+
+.placeholder-selected {
+  color: #888;
+}
+
+.controls-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  width: 90%;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1200px;      /* You can adjust as needed */
+  width: 100%;
+  gap: 16px;
+}
+
+.form-group {
+  flex: 1 1 300px;         /* Each box minimum 300px, grows as space allows */
+  max-width: 100%;
+}
+
+.full-width {
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+
+    .sectorDropdown{
+        width:90vw;
+    }
+}

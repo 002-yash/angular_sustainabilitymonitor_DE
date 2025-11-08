@@ -1,0 +1,64 @@
+<div class="container container-folders">
+    <div class="card card-folders">
+        <div class="card-header">
+            <h6 class="card-title m-0">Company Reports</h6>
+        </div>
+
+        <ng-container *ngIf="isLoading; else foldersContent">
+            <p class="loading-text">Loading reports...</p>
+        </ng-container>
+
+        <ng-template #foldersContent>
+            <!-- Filter Input -->
+            <div class="filter-container">
+                <input
+                        type="text"
+                        [(ngModel)]="searchQuery"
+                        (input)="filterCompanies()"
+                        placeholder="Search companies..."
+                        class="filter-input"
+                />
+            </div>
+
+            <!-- Folder List -->
+            <div id="main-folders" class="d-flex flex-column">
+                <div *ngFor="let company of displayedCompanies" class="folder-container">
+                    <!-- Folder Name -->
+                    <button class="folder-button" (click)="toggleFolder(company)">
+                        <fa-icon [icon]="faFolder" class="folder-icon-color"></fa-icon>
+                        {{ company.name }}
+                    </button>
+
+                    <!-- Report List -->
+                    <div *ngIf="company.isOpen" class="reports-list">
+                        <div *ngFor="let report of company.reports" class="report-item">
+                            <a (click)="openPDF(report.s3_url_production)" target="_blank">
+                                <fa-icon [icon]="faFile" class="file-icon-color"></fa-icon>
+                                {{ report.report_filename }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination Controls -->
+            <div class="pagination-container" *ngIf="totalPages > 1">
+                <button
+                        class="pagination-button"
+                        [disabled]="currentPage === 1"
+                        (click)="goToPage(currentPage - 1)"
+                >
+                    &lt; Previous
+                </button>
+                <span>Page {{ currentPage }} of {{ totalPages }}</span>
+                <button
+                        class="pagination-button"
+                        [disabled]="currentPage === totalPages"
+                        (click)="goToPage(currentPage + 1)"
+                >
+                    Next &gt;
+                </button>
+            </div>
+        </ng-template>
+    </div>
+</div>

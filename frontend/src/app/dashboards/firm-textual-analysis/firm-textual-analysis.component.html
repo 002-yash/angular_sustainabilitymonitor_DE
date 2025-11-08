@@ -1,0 +1,28 @@
+<div class="scrollbar" id="style-1" style="min-height: 100vh; padding: 1.5rem">
+    <h1>Firm Textual Analysis</h1>
+    <hr>
+    <p>
+        In this dashboard, you can visualize the textual analysis of sustainability reports, view distribution of topics,
+        sentiment analysis, most frequent bigrams, and word clouds for selected firms.
+    </p>
+    <p>Choose Year:</p>
+    <select [(ngModel)]="selectedYear" (change)="updateDashboard()">
+        <option value="" disabled selected>Select a year</option>
+        <option *ngFor="let year of years" [value]="year">{{ year }}</option>
+    </select>
+
+    <p>Choose Firm:</p>
+    <select [(ngModel)]="selectedFirm" (change)="updateDashboard()">
+        <option value="" disabled selected>Select a firm</option>
+        <option *ngFor="let firm of firms" [value]="firm">{{ firm }}</option>
+    </select>
+
+    <div *ngIf="bigramAndWordcloudDataAvailable">
+        <h3>Top 5 Bigrams</h3>
+        <canvas id="bigramChart"></canvas>
+    </div>
+
+    <div *ngIf="!bigramAndWordcloudDataAvailable">
+        <p>No data available for the selected firm and year combination.</p>
+    </div>
+</div>

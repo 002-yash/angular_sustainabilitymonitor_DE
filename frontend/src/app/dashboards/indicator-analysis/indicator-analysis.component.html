@@ -1,0 +1,151 @@
+<div class="scrollbar" id="style-1" width="99%" style="min-height: 100vh; padding: 1.5rem">
+  <app-fullscreen-spinner [loading]="loading"></app-fullscreen-spinner>
+
+  <div *ngIf="!loading" class="controls d-md-none">
+    <!-- <label for="indicatorCategoryDropdown">Select Indicator Category:</label> -->
+    <mat-form-field appearance="outline" [ngClass]="'categoryDropdown'">
+      <mat-select
+        [(value)]="selectedIndicatorCategory"
+        (selectionChange)="onIndicatorCategoryChange($event.value)"
+        placeholder="Select a Category"
+        [disableOptionCentering]="true"
+      >
+        <mat-option [value]="'emissions'">Greenhouse Gas Emissions (tonnes)</mat-option>
+        <mat-option [value]="'waste'">Waste Management (tonnes)</mat-option>
+        <mat-option [value]="'water'">Water Management (m³)</mat-option>
+        <mat-option [value]="'energy'">Energy Management (mwh)</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+  <div class="d-none d-md-block">
+  <div class="controls">
+    <span class="category-label">Select Indicator Category:</span>
+    <div class="button-group">
+      <button
+        type="button"
+        class="category-button"
+        [class.active]="selectedIndicatorCategory === 'emissions'"
+        (click)="onIndicatorCategoryChange('emissions')"
+      >
+        Greenhouse Gas Emissions (tonnes)
+      </button>
+      <button
+        type="button"
+        class="category-button"
+        [class.active]="selectedIndicatorCategory === 'waste'"
+        (click)="onIndicatorCategoryChange('waste')"
+      >
+        Waste Management (tonnes)
+      </button>
+      <button
+        type="button"
+        class="category-button"
+        [class.active]="selectedIndicatorCategory === 'water'"
+        (click)="onIndicatorCategoryChange('water')"
+      >
+        Water Management (m³)
+      </button>
+      <button
+        type="button"
+        class="category-button"
+        [class.active]="selectedIndicatorCategory === 'energy'"
+        (click)="onIndicatorCategoryChange('energy')"
+      >
+        Energy Management (mwh)
+      </button>
+    </div>
+  </div>
+  </div>
+
+  <div class="d-flex justify-content-end mb-3">
+  <button mat-raised-button color="warn" (click)="clearAllFilters()">Clear All Filters</button>
+</div>
+
+  <div *ngIf="!loading" class="table-container">
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+      <!-- Company Name Column with Filter -->
+      <ng-container matColumnDef="company" sticky>
+        <th mat-header-cell *matHeaderCellDef>
+          Company Name
+          <mat-select
+            [(ngModel)]="selectedCompanies"
+            (selectionChange)="updateTableForCompany()"
+            multiple
+            placeholder="Filter by company"
+            [disableOptionCentering]="true"
+          >
+            <mat-option *ngFor="let companyName of allCompanies" [value]="companyName">
+              {{ companyName }}
+            </mat-option>
+          </mat-select>
+        </th>
+        <td mat-cell *matCellDef="let company" [ngClass]="'company'">{{ company.company_alias }}</td>
+      </ng-container>
+      <ng-container matColumnDef="year">
+        <th mat-header-cell *matHeaderCellDef>
+          Year
+        <mat-select
+          [(ngModel)]="selectedYears"
+          (selectionChange)="updateTable()"
+          multiple
+          placeholder="Filter by year"
+          [disableOptionCentering]="true"
+        >
+          <mat-option *ngFor="let year of allYears" [value]="year">
+            {{ year }}
+          </mat-option>
+        </mat-select>
+        </th>
+        <td mat-cell *matCellDef="let company">{{ company.report_year }}</td>
+      </ng-container>
+      <ng-container matColumnDef="sector">
+        <th mat-header-cell *matHeaderCellDef>
+          Sector
+          <mat-select
+            [(ngModel)]="selectedSector"
+            (selectionChange)="onSectorChange()"
+            multiple
+            placeholder="Filter by sector"
+            [disableOptionCentering]="true"
+          >
+            <mat-option *ngFor="let sector of sectors" [value]="sector">
+              {{ sector }}
+            </mat-option>
+          </mat-select>
+        </th>
+        <td mat-cell *matCellDef="let company" [ngClass]="'sector'">{{ company.nace_lev1_desc }}</td>
+      </ng-container>
+
+      <ng-container *ngIf="availableIndicators.length" matColumnDef="{{ selectedIndicatorCategory }}">
+        <th mat-header-cell *matHeaderCellDef>
+          {{ selectedCategoryDisplayName }}
+          <div [ngClass]="['sub-header', 'indicator-grid-' + indicatorGrid]">
+            <span *ngFor="let indicator of availableIndicators">{{ indicator.label }}</span>
+          </div>
+        </th>
+        <td mat-cell *matCellDef="let element" [ngClass]="['indicator', 'indicator-grid-' + indicatorGrid]">
+          <span *ngFor="let indicator of availableIndicators">
+            {{ element[indicator.field] ? formatValue(element[indicator.field]) : "-" }}
+            <span
+              *ngIf="
+                element.hasOwnProperty(indicator.field + '_change') && element[indicator.field + '_change'] !== null
+              "
+              class="percentage-change"
+              [ngClass]="element[indicator.field + '_change'] > 0 ? 'positive' : 'negative'"
+            >
+              ({{ element[indicator.field + "_change"] > 0 ? "⬆" : "⬇" }}
+              {{ element[indicator.field + "_change"] | number : "1.2-2" }}%)
+            </span>
+          </span>
+        </td>
+      </ng-container>
+
+      <!-- Table Header and Rows -->
+      <tr mat-header-row *matHeaderRowDef="displayedColumns; sticky: true"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+    </table>
+  </div>
+
+  <mat-paginator [pageSize]="10" [pageSizeOptions]="[10, 25, 50]" showFirstLastButtons></mat-paginator>
+
+</div>

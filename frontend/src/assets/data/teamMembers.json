@@ -1,0 +1,370 @@
+[
+  {
+    "name": "Gabriela Alves Werb",
+    "image": "./assets/img/team_members/Gabriela_ Alves_Werb.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/gabrielaalveswerb/"
+    },
+    "role": "Project Coordinator"
+  },
+  {
+    "name": "Chaitanya Manjrekar",
+    "image": "./assets/img/team_members/Chaitanya_Manjrekar.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/chaitanya-manjrekar/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Hafiz Salman",
+    "image": "./assets/img/team_members/Hafiz_Salman.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/hafiz-muhammad-salman"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Shahzaib Sherali",
+    "image": "./assets/img/team_members/Shahzaib_Sherali.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/shahzaib-sherali-795b061a1/"
+    },
+    "role": "Web-Integration"
+  },
+    {
+    "name": "Pooja Tailor",
+    "image": "./assets/img/team_members/Pooja_Tailor.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/poojatailor/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Fazeel Razzaq",
+    "image": "./assets/img/team_members/Fazeel_Razzaq.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/mfrazzaq/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Farjatun Nessa",
+    "image": "./assets/img/team_members/Farjatun_Nessa.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/farjatun-nessa-3a186819b/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Vishwa Kakadiya",
+    "image": "./assets/img/team_members/Vishwa_Kakadiya.jpeg",
+    "social_link": {
+      "linkedin": "www.linkedin.com/in/vishwakakadiya"
+    },
+    "role": "Textual-Analysis"
+  },
+  {
+    "name": "Priyanka Vadiwala",
+    "image": "./assets/img/team_members/Priyanka_Vadiwala.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/priyanka-vadiwala-35a21a187/"
+    },
+    "role": "Textual-Analysis"
+  },
+  {
+    "name": "Emin Guliyev",
+    "image": "./assets/img/team_members/Emin_Guliyev.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/emin-guliyev-30b784204/"
+    },
+    "role": "Data-Management"
+  },
+  {
+    "name": "Moonis Rasheed",
+    "image": "./assets/img/team_members/Moonis_Rasheed.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/moonis-rasheed/"
+    },
+    "role": "Data-Management"
+  },
+    {
+    "name": "Shiva Bojja",
+    "image": "./assets/img/team_members/Shiva_Bojja.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/shivakrishnabojja"
+    },
+    "role": "Data-Management"
+  },
+  {
+    "name": "Raj Kanani",
+    "image": "./assets/img/team_members/Raj_Kanani.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/rajkanani/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Pooja Seetharam",
+    "image": "./assets/img/team_members/pooja.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/pooja-k-s-0b3099192/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Muhammad Faizan",
+    "image": "./assets/img/team_members/Muhammad_Faizan.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/faixan23/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Sumit Chothani",
+    "image": "./assets/img/team_members/Sumit_Chothani.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/mahbubnayeem007/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "MD R M Yusuf Naeem",
+    "image": "./assets/img/team_members/MD_R_M_Yusuf_Naeem.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/mahbubnayeem007/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Nikhitha Yerrathota",
+    "image": "./assets/img/team_members/Nikhitha_Yerrathota.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/nikhitha-yerrathota-7929061a1"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Quazi Ameer Hammad",
+    "image": "./assets/img/team_members/QuaziAmeer_Hammad.jpg",
+    "social_link": {
+      "linkedin": "http://www.linkedin.com/in/qazi-ameer-hammad"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Shoaib Iftikhar",
+    "image": "./assets/img/team_members/Shoaib_Iftikhar.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/shoaib-iftikhar-60a3a5169/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Raj Sonawala",
+    "image": "./assets/img/team_members/Raj_Sonawala.png",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/raj-sonawala-413601184/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Nimra Aziz",
+    "image": "./assets/img/team_members/Nimra_Aziz.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/nimraaziz77/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Binit Bambhroliya",
+    "image": "./assets/img/team_members/Binit_Bambhroliya.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/binit-bambhroliya"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Ali Abbas",
+    "image": "./assets/img/team_members/Ali_Abbas.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/aliabbas097"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Minhajul Islam Rahid",
+    "image": "./assets/img/team_members/MinhajulIslam_Rahid.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/rahid/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Jyotsana Shankar",
+    "image": "./assets/img/team_members/Jyotsana_Shankar.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/jyotsana-shankar/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Md Mahmud Hasan",
+    "image": "./assets/img/team_members/MdMahmud_Hasan.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/mahmud-dev/"
+    },
+    "role": "Data-Extraction"
+  },
+  {
+    "name": "Luan Nguyen",
+    "image": "./assets/img/team_members/Luan_Nguyen.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/luan-nguyen-61b060153/"
+    },
+    "role": "Data Collector"
+  },
+  {
+    "name": "Tung Le Thanh",
+    "image": "./assets/img/team_members/TungLe_Thanh.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/tungle98/"
+    },
+    "role": "Data Collector"
+  },
+  {
+    "name": "Ha Nguyen",
+    "image": "./assets/img/team_members/Ha_Nguyen.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/haa-nguyen/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Mustaqeem Khalid",
+    "image": "./assets/img/team_members/Mustaqeem_Khalid.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/raja-mustaqeem-khalid-8590b6116"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Vedant Asawale",
+    "image": "./assets/img/team_members/Vedant_Asawale.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/vedant-asawale-80076b107/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Ashlesh Mithur",
+    "image": "./assets/img/team_members/Ashlesh_Mithur.png",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/ashleshmithur/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Sneha Srinivasa",
+    "image": "./assets/img/team_members/Sneha_Srinivasa.png",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/sneha-gowda/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Nikhil Bajaj",
+    "image": "./assets/img/team_members/Nikhil_Bajaj.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/nikhilbajaj1474/"
+    },
+    "role": "Visualization"
+  },
+  {
+    "name": "Kantish Chowdhury",
+    "image": "./assets/img/team_members/Kantish_Chowdhury.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/kantish-roy-chowdhury-15657331/"
+    },
+    "role": "Data Analyst"
+  },
+  {
+    "name": "Faiaz Sharaf",
+    "image": "./assets/img/team_members/Faiaz_Sharaf.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/faiazsharaf"
+    },
+    "role": "Admin-panel"
+  },
+  {
+    "name": "Sushmita Dahal",
+    "image": "./assets/img/team_members/Sushmita_Dahal.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/sushmita-dahal-a12443114"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Hardik Dudhat",
+    "image": "./assets/img/team_members/Hardik_Dudhat.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/hardikkumar-vrajlal-dudhat-a345b215a"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Milan Sangani",
+    "image": "./assets/img/team_members/Milan_Sangani.jpeg",
+    "social_link": {
+      "linkedin": "http://www.linkedin.com/in/milankumar-sangani-594162213"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Parth Saliya",
+    "image": "./assets/img/team_members/Parth_Saliya.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/parth-saliya-09b814213/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Priyank Dudhat",
+    "image": "./assets/img/team_members/Priyank_Dudhat.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/priyankdudhat13/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Siddharth Kothari",
+    "image": "./assets/img/team_members/Siddharth_Kothari.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/siddharth-kothari-2a468a114/"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Milan Goti",
+    "image": "./assets/img/team_members/Milan_Goti.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/milangoti100"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Ruchit Dobariya",
+    "image": "./assets/img/team_members/Ruchit_Dobariya.jpg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/ruchit-dobariya"
+    },
+    "role": "Web-Integration"
+  },
+  {
+    "name": "Zehra Khan",
+    "image": "./assets/img/team_members/Zehra_Khan.jpeg",
+    "social_link": {
+      "linkedin": "https://www.linkedin.com/in/zehrajk/"
+    },
+    "role": "Web-Integration"
+  }
+]

@@ -1,0 +1,22 @@
+/* .generic-blockquote {
+    background: #f9f9ff;
+} */
+
+.summary-box {
+    border-radius: 15px;
+    opacity: 0.9;
+    margin: 2px;
+}
+
+@media (max-width: 991px) {
+    .home_banner_area{
+        height: 80vh;
+    }
+    /* .summary-box{
+        padding: 2px 1px;
+    } */
+
+    .home_banner_area .banner_inner {
+        top: 55%;
+    }
+}
