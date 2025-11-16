@@ -11,19 +11,19 @@ export class DashboardComponent implements OnInit {
   dataLinks: any = [
     {
       tab: "indicator-analysis",
-      name: "Indicator Analysis",
+      name: "DASHBOARD.INDICATOR_ANALYSIS_NAME",
       description: "",
       icon: faIndustry,
     },
     {
       tab: "firm-analysis",
-      name: "Firm Analysis",
+      name: "DASHBOARD.FIRM_ANALYSIS_NAME",
       description: "",
       icon: faWandMagicSparkles,
     },
     {
       tab: "sector-analysis",
-      name: "Sector Analysis",
+      name: "DASHBOARD.SECTOR_ANALYSIS_NAME",
       description: "",
       icon: faCloud,
     }

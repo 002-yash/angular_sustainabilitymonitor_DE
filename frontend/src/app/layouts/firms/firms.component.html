@@ -3,7 +3,7 @@
     <div class="row justify-content-center">
       <div class="col-lg-5">
         <div class="main_title">
-          <h2 class="mb-3">Firms</h2>
+          <h2 class="mb-3">{{ 'FIRMS_LIST.TITLE' | translate }}</h2>
         </div>
       </div>
     </div>
@@ -21,12 +21,12 @@
     </div>
     <div class="row" *ngIf="!loading && hasMoreFirms">
       <div class="col-md-12 text-center">
-        <button class="genric-btn default circle" (click)="loadMore()">Load more</button>
+        <button class="genric-btn default circle" (click)="loadMore()">{{ 'FIRMS_LIST.LOAD_MORE' | translate }}</button>
       </div>
     </div>
     <div class="row" *ngIf="loading">
       <div class="col-md-12 text-center">
-        <p>Loading more firms...</p>
+        <p>{{ 'FIRMS_LIST.LOADING_TEXT' | translate }}</p>
       </div>
     </div>
     <!-- <div class="grid-prod" *ngIf="firms.length !== 0" infinite-scroll [infiniteScrollDistance]="distance" [infiniteScrollThrottle]="throttle" (scrolled)="onScroll()">

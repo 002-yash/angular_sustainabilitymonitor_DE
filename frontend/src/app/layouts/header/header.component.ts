@@ -1,5 +1,5 @@
 import { Component, ElementRef, HostListener, OnInit, ViewChild } from '@angular/core';
-
+import { TranslateService } from '@ngx-translate/core';
 @Component({
   selector: 'app-header',
   templateUrl: './header.component.html',
@@ -10,7 +10,7 @@ export class HeaderComponent implements OnInit {
   sticky: boolean = false;
   elementPosition: any;
 
-  constructor() { }
+  // constructor() { }
 
   ngOnInit(): void {}
 
@@ -37,4 +37,52 @@ export class HeaderComponent implements OnInit {
       }
     }, 200);
   }
+
+ private readonly LANG_STORAGE_KEY = 'selected_language_code'; 
+
+  selectedLanguage: string = 'English'; 
+
+  languages: { name: string, code: string }[] = [
+    { name: 'English', code: 'en' },
+    { name: 'Français', code: 'fr' },
+    { name: 'Español', code: 'es' },
+    { name: 'Deutsch', code: 'de' },
+    { name: 'Italiano', code: 'it' }, 
+    { name: 'Nederlands', code: 'nl' },
+    { name: '中文', code: 'zh' },
+    { name: 'العربية', code: 'ar' }
+  ];
+  
+ 
+  // selectLanguage(langName: string): void {
+  //   this.selectedLanguage = langName;
+  //   console.log(`Language changed to: ${langName}`);
+  // }
+
+
+
+  constructor(private translate: TranslateService) {
+    const defaultLangCode = 'en';
+    const storedLangCode = localStorage.getItem(this.LANG_STORAGE_KEY);
+     const initialLangCode = storedLangCode || defaultLangCode;
+
+   this.translate.setDefaultLang(defaultLangCode);
+    this.translate.use(initialLangCode); 
+    const initialLangObj = this.languages.find(l => l.code === initialLangCode);
+    this.selectedLanguage = initialLangObj ? initialLangObj.name : 'English';
+  }
+
+  
+  selectLanguage(langName: string): void {
+   
+    const selectedLangObj = this.languages.find(l => l.name === langName);
+    const langCode = selectedLangObj ? selectedLangObj.code : 'en';
+
+    this.translate.use(langCode);
+
+localStorage.setItem(this.LANG_STORAGE_KEY, langCode);
+    this.selectedLanguage = langName;
+  }
+  
+
 }

@@ -15,14 +15,14 @@
             </div>
             <div class="col-md-12 text-center">
               <a target="_blank" [href]="firmDetails?.company_url" class="genric-btn default circle arrow">
-                View more<span class="ti-arrow-right"></span>
+                {{ 'FIRM_DETAILS.VIEW_MORE_BUTTON' | translate }}<span class="ti-arrow-right"></span>
               </a>
             </div>
           </div>
         </div>
 
         <div class="section-top-border">
-          <h3 class="mb-30 title_color">PDF Reports</h3>
+          <h3 class="mb-30 title_color">{{ 'FIRM_DETAILS.REPORTS_TITLE' | translate }}</h3>
           <div class="row mb-5">
             <div class="grid-prod" *ngIf="firmReports.length > 0">
               <div class="prod-grid" *ngFor="let report of firmReports">
@@ -35,7 +35,7 @@
             <ng-container *ngIf="firmReports.length === 0">
               <div class="col-md-12 text-center">
                 <h5 class="text-error text-danger">
-                  Oops, we currently have no PDF reports available for this firm. Check back later!
+                  {{ 'FIRM_DETAILS.NO_REPORTS_AVAILABLE' | translate }}
                 </h5>
               </div>
             </ng-container>

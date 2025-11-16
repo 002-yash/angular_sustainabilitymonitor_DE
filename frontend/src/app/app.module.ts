@@ -38,7 +38,17 @@ import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatPaginatorModule } from '@angular/material/paginator';
 import { FullscreenSpinnerComponent } from './components/common/fullscreen-spinner/fullscreen-spinner.component';
+import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
+import { TranslateModule, TranslateLoader } from '@ngx-translate/core';
+import { TranslateHttpLoader } from '@ngx-translate/http-loader';
+import { HttpClient } from '@angular/common/http';
 
+import { MatPaginatorIntl } from '@angular/material/paginator';
+import { PaginatorIntlService } from './core/services/paginator-intl.service';
+
+export function HttpLoaderFactory(http: HttpClient) {
+  return new TranslateHttpLoader(http, './assets/i18n/', '.json'); 
+}
 @NgModule({
   declarations: [
     AppComponent,
@@ -82,9 +92,18 @@ import { FullscreenSpinnerComponent } from './components/common/fullscreen-spinn
     ReactiveFormsModule,
     MatProgressSpinnerModule,
     MatAutocompleteModule,
-    MatPaginatorModule
+    MatPaginatorModule,
+    NgbModule,
+  TranslateModule.forRoot({
+  loader: {
+    provide: TranslateLoader,
+    useFactory: HttpLoaderFactory, 
+    deps: [HttpClient] 
+  }
+}),
+
   ],
-  providers: [],
+  providers: [{ provide: MatPaginatorIntl, useClass: PaginatorIntlService }],
   bootstrap: [AppComponent]
 })
-export class AppModule { }
+export class AppModule { }  

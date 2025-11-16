@@ -6,6 +6,7 @@ import { ChangeDetectorRef } from '@angular/core';
 import { FormControl } from '@angular/forms';
 import { Observable } from 'rxjs';
 import { map, startWith } from 'rxjs/operators';
+import { TranslateService } from '@ngx-translate/core';
 
 interface ApiResponse {
   status: number;
@@ -57,10 +58,10 @@ export class FirmAnalysisComponent implements OnInit {
   };
 
   public categoryList = [
-    { name: 'emissions', label: 'Emissions' },
-    { name: 'energy_management', label: 'Energy Management' },
-    { name: 'waste_management', label: 'Waste Management' },
-    { name: 'water_management', label: 'Water Management' },
+    { name: 'emissions', label: 'INDICATOR_DASH.EMISSIONS_LBL' },
+    { name: 'energy_management', label: 'INDICATOR_DASH.ENERGY_LBL' },
+    { name: 'waste_management', label: 'INDICATOR_DASH.WASTE_LBL' },
+    { name: 'water_management', label: 'INDICATOR_DASH.WATER_LBL' },
   ];
   getCompanies: (companies: string[]) => Observable<string[]>;
 
@@ -112,30 +113,30 @@ export class FirmAnalysisComponent implements OnInit {
 
   private indicatorCategories: Record<string, { label: string; field: keyof Indicator }[]> = {
     emissions: [
-      { label: 'Scope 1 Emissions', field: 'greenhouse_gas_emission_scope1_tonnes' },
-      { label: 'Scope 2 Emissions', field: 'greenhouse_gas_emission_scope2_tonnes' },
-      { label: 'Scope 3 Emissions', field: 'greenhouse_gas_emission_scope3_tonnes' },
-      { label: 'Total Emissions', field: 'greenhouse_gas_emission_total_tonnes' }
+      { label: 'CHART.SCOPE_1', field: 'greenhouse_gas_emission_scope1_tonnes' },
+      { label: 'CHART.SCOPE_2', field: 'greenhouse_gas_emission_scope2_tonnes' },
+      { label: 'CHART.SCOPE_3', field: 'greenhouse_gas_emission_scope3_tonnes' },
+      { label: 'CHART.TOTAL_EMISSIONS', field: 'greenhouse_gas_emission_total_tonnes' }
     ],
     energy_management: [
-      { label: 'Total Electricity Consumption', field: 'total_electricity_consumption_mwh' },
-      { label: 'Renewable Electricity Consumption', field: 'total_electricity_consumption_renewable_mwh' },
-      { label: 'Total Fuel Consumption', field: 'total_fuel_consumption_mwh' },
-      { label: 'Renewable Fuel Consumption', field: 'total_fuel_consumption_renewable_mwh' },
-      { label: 'Total Energy Consumption', field: 'total_energy_consumption_mwh' },
-      { label: 'Total Renewable Energy Consumption', field: 'total_energy_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_ELECTRICITY', field: 'total_electricity_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_ELECTRICITY', field: 'total_electricity_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_FUEL', field: 'total_fuel_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_FUEL', field: 'total_fuel_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_ENERGY', field: 'total_energy_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_ENERGY', field: 'total_energy_consumption_renewable_mwh' },
     ],
     waste_management: [
-      { label: 'Total Waste Recycled', field: 'total_waste_recycled_tonnes' },
-      { label: 'Total Waste', field: 'total_waste_tonnes' },
+      { label: 'CHART.WASTE_RECYCLED', field: 'total_waste_recycled_tonnes' },
+      { label: 'CHART.TOTAL_WASTE', field: 'total_waste_tonnes' },
     ],
     water_management: [
-      { label: 'Total Waste Water', field: 'total_waste_water_m3' },
-      { label: 'Total Water Consumption', field: 'total_water_consumption_m3' },
+      { label: 'CHART.TOTAL_WASTE_WATER', field: 'total_waste_water_m3' },
+      { label: 'CHART.TOTAL_WATER', field: 'total_water_consumption_m3' },
     ],
   };
 
-  constructor(private http: HttpClient, private cdr: ChangeDetectorRef) { }
+  constructor(private http: HttpClient, private cdr: ChangeDetectorRef,private translate: TranslateService) { }
 
   ngOnInit(): void {
     this.loadCompanies();
@@ -204,17 +205,17 @@ export class FirmAnalysisComponent implements OnInit {
     this.reportedIndicators = uniqueReportedIndicators.size; // Store only unique indicators count
 
     const yAxisLabelMap: Record<string, string> = {
-      emissions: "Greenhouse Gas Emission (Tonnes)",
-      energy_management: "Energy Management (MWh)",
-      water_management: "Water Consumption (m³)",
-      waste_management: "Waste Generated (Tonnes)",
+      emissions: "CHART.EMISSIONS_Y_AXIS",
+      energy_management: "CHART.ENERGY_Y_AXIS",
+      water_management: "CHART.WATER_Y_AXIS",
+      waste_management: "CHART.WASTE_Y_AXIS",
     };
 
     let updatedCategoryList: { name: string; label: string }[] = [...[
-      { name: 'emissions', label: 'Emissions' },
-      { name: 'energy_management', label: 'Energy Management' },
-      { name: 'waste_management', label: 'Waste Management' },
-      { name: 'water_management', label: 'Water Management' }
+      { name: 'emissions', label: 'INDICATOR_DASH.EMISSIONS_LBL' },
+      { name: 'energy_management', label: 'INDICATOR_DASH.ENERGY_LBL' },
+      { name: 'waste_management', label: 'INDICATOR_DASH.WASTE_LBL' },
+      { name: 'water_management', label: 'INDICATOR_DASH.WATER_LBL' }
     ]];
 
     // Reset chartData properly
@@ -235,7 +236,7 @@ export class FirmAnalysisComponent implements OnInit {
           });
 
           return {
-            label: indicator.label,
+            label: this.translate.instant(indicator.label),
             data,
             backgroundColor: this.indicatorColors[indicator.field] || 'rgba(0, 0, 0, 0.7)',
             borderWidth: 0,
@@ -245,6 +246,10 @@ export class FirmAnalysisComponent implements OnInit {
 
       if (datasets.length > 0) {
         this.chartData[category.name] = { labels, datasets };
+
+        const xAxisTitle = this.translate.instant('CHART.YEAR_TITLE');
+        const yAxisTitle = this.translate.instant(yAxisLabelMap[category.name] || 'CHART.VALUES_TITLE');
+
         this.chartOptions[category.name] = {
           responsive: true,
           plugins: {
@@ -252,12 +257,12 @@ export class FirmAnalysisComponent implements OnInit {
             tooltip: { mode: 'index', intersect: false },
           },
           scales: {
-            x: { stacked: false, title: { display: true, text: 'Reported Year' } },
+            x: { stacked: false, title: { display: true, text: xAxisTitle } },
             y: {
               stacked: false,
               title: {
                 display: true,
-                text: yAxisLabelMap[category.name] || "Values",
+                text: yAxisTitle,
               },
             },
           },

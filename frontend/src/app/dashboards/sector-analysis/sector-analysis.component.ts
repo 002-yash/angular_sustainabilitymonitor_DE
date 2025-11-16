@@ -5,6 +5,7 @@ import { ChartOptions, ChartType, ChartData } from 'chart.js';
 import { environment } from "../../../environments/environment";
 import { ChangeDetectorRef } from '@angular/core';
 import { FormControl } from '@angular/forms';
+import { TranslateService } from '@ngx-translate/core';
 
 interface ApiResponse {
   status: number;
@@ -56,19 +57,23 @@ export class SectorAnalysisComponent implements OnInit {
   private allData: Indicator[] = [];
 
   private categoryDisplayNames: Record<string, string> = {
-    emissions: 'tonnes',
-    waste: 'tonnes',
-    water: 'm³',
-    energy: 'mwh',
+    emissions: 'INDICATOR_TABLE.EMISSIONS_DISPLAY',
+    waste: 'INDICATOR_TABLE.WASTE_DISPLAY',
+    water: 'INDICATOR_TABLE.WATER_DISPLAY',
+    energy: 'INDICATOR_TABLE.ENERGY_DISPLAY',
   
   };
 
   public chartOptions: ChartOptions = this.getChartOptions(); // Initialize chart options
 
     public get selectedCategoryDisplayName(): string {
-      return this.selectedIndicatorCategory ? this.categoryDisplayNames[this.selectedIndicatorCategory] : this.categoryDisplayNames['emissions'];
+      const key = this.selectedIndicatorCategory ? this.categoryDisplayNames[this.selectedIndicatorCategory] : this.categoryDisplayNames['emissions'];
+      return this.translate.instant(key);
     }
     private getChartOptions(): ChartOptions {
+      const xAxisTitle = this.translate.instant('CHART.YEAR_TITLE');
+    const yAxisTitle = this.translate.instant(this.selectedCategoryDisplayName);
+
       return {
         responsive: true,
         plugins: {
@@ -76,8 +81,8 @@ export class SectorAnalysisComponent implements OnInit {
           tooltip: { mode: 'index', intersect: false },
         },
         scales: {
-          x: { stacked: false, title: { display: true, text: 'Years' } },
-          y: { stacked: false, title: { display: true, text: this.selectedCategoryDisplayName } },
+          x: { stacked: false, title: { display: true, text: xAxisTitle } },
+          y: { stacked: false, title: { display: true, text: yAxisTitle } },
         },
       };
     }
@@ -113,30 +118,30 @@ export class SectorAnalysisComponent implements OnInit {
 
   private indicatorCategories: Record<string, { label: string; field: keyof Indicator }[]> = {
     emissions: [
-      { label: 'Scope 1', field: 'greenhouse_gas_emission_scope1_tonnes' },
-      { label: 'Scope 2', field: 'greenhouse_gas_emission_scope2_tonnes' },
-      { label: 'Scope 3', field: 'greenhouse_gas_emission_scope3_tonnes' },
-      { label: 'Total', field: 'greenhouse_gas_emission_total_tonnes' },
+      { label: 'CHART.SCOPE_1', field: 'greenhouse_gas_emission_scope1_tonnes' },
+      { label: 'CHART.SCOPE_2', field: 'greenhouse_gas_emission_scope2_tonnes' },
+      { label: 'CHART.SCOPE_3', field: 'greenhouse_gas_emission_scope3_tonnes' },
+      { label: 'CHART.TOTAL_EMISSIONS', field: 'greenhouse_gas_emission_total_tonnes' },
     ],
     waste: [
-      { label: 'Total Waste', field: 'total_waste_tonnes' },
-      { label: 'Recycled Waste', field: 'total_waste_recycled_tonnes' },
+      { label: 'CHART.TOTAL_WASTE', field: 'total_waste_tonnes' },
+      { label: 'CHART.WASTE_RECYCLED', field: 'total_waste_recycled_tonnes' },
     ],
     water: [
-      { label: 'Total Water Consumption', field: 'total_water_consumption_m3' },
-      { label: 'Total Waste Water', field: 'total_waste_water_m3' },
+      { label: 'CHART.TOTAL_WATER', field: 'total_water_consumption_m3' },
+      { label: 'CHART.TOTAL_WASTE_WATER', field: 'total_waste_water_m3' },
     ],
     energy: [
-      { label: 'Total Electricity Consumption', field: 'total_electricity_consumption_mwh' },
-      { label: 'Renewable Electricity Consumption', field: 'total_electricity_consumption_renewable_mwh' },
-      { label: 'Total Fuel Consumption', field: 'total_fuel_consumption_mwh' },
-      { label: 'Renewable Fuel Consumption', field: 'total_fuel_consumption_renewable_mwh' },
-      { label: 'Total Energy Consumption', field: 'total_energy_consumption_mwh' },
-      { label: 'Renewable Energy Consumption', field: 'total_energy_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_ELECTRICITY', field: 'total_electricity_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_ELECTRICITY', field: 'total_electricity_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_FUEL', field: 'total_fuel_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_FUEL', field: 'total_fuel_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_ENERGY', field: 'total_energy_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_ENERGY', field: 'total_energy_consumption_renewable_mwh' },
     ],
   };
 
-  constructor(private http: HttpClient, private cdr: ChangeDetectorRef) {}
+  constructor(private http: HttpClient, private cdr: ChangeDetectorRef, private translate: TranslateService) {}
 
   ngOnInit(): void {
     this.loadCompanies();
@@ -237,7 +242,8 @@ export class SectorAnalysisComponent implements OnInit {
       labels,
       datasets: datasets
     };
-
+    
+    this.chartOptions = this.getChartOptions();
     this.cdr.detectChanges();
   }
 }

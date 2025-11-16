@@ -6,6 +6,9 @@ import { MatPaginator } from '@angular/material/paginator';
 import { MatTableDataSource } from '@angular/material/table';
 import { ViewChild, AfterViewInit } from '@angular/core';
 
+import { TranslateService } from '@ngx-translate/core';
+
+
 interface ApiResponse {
   status: number;
   code: number;
@@ -62,38 +65,39 @@ export class IndicatorAnalysisComponent implements OnInit {
     this.dataSource.paginator = this.paginator;
   }
   private categoryDisplayNames: Record<string, string> = {
-    emissions: 'Greenhouse Gas Emissions (tonnes)',
-    waste: 'Waste Management (tonnes)',
-    water: 'Water Management (m³)',
-    energy: 'Energy Management (mwh)',
+    emissions: 'INDICATOR_TABLE.EMISSIONS_DISPLAY',
+    waste: 'INDICATOR_TABLE.WASTE_DISPLAY',
+    water: 'INDICATOR_TABLE.WATER_DISPLAY',
+    energy: 'INDICATOR_TABLE.ENERGY_DISPLAY',
   };
 
   public get selectedCategoryDisplayName(): string {
-    return this.categoryDisplayNames[this.selectedIndicatorCategory] || this.selectedIndicatorCategory;
+    const key = this.categoryDisplayNames[this.selectedIndicatorCategory] || this.selectedIndicatorCategory;
+    return this.translate.instant(key);
   }
 
   private indicatorCategories: Record<string, { label: string; field: keyof Indicator }[]> = {
     emissions: [
-      { label: 'Scope 1', field: 'greenhouse_gas_emission_scope1_tonnes' },
-      { label: 'Scope 2', field: 'greenhouse_gas_emission_scope2_tonnes' },
-      { label: 'Scope 3', field: 'greenhouse_gas_emission_scope3_tonnes' },
-      { label: 'Total', field: 'greenhouse_gas_emission_total_tonnes' },
+      { label: 'CHART.INDICATOR_SCOPE_1', field: 'greenhouse_gas_emission_scope1_tonnes' },
+      { label: 'CHART.INDICATOR_SCOPE_2', field: 'greenhouse_gas_emission_scope2_tonnes' },
+      { label: 'CHART.INDICATOR_SCOPE_3', field: 'greenhouse_gas_emission_scope3_tonnes' },
+      { label: 'CHART.TOTAL_EMISSIONS', field: 'greenhouse_gas_emission_total_tonnes' },
     ],
     waste: [
-      { label: 'Total Waste', field: 'total_waste_tonnes' },
-      { label: 'Recycled Waste', field: 'total_waste_recycled_tonnes' },
+      { label: 'CHART.TOTAL_WASTE', field: 'total_waste_tonnes' },
+      { label: 'CHART.WASTE_RECYCLED', field: 'total_waste_recycled_tonnes' },
     ],
     water: [
-      { label: 'Total Water Consumption', field: 'total_water_consumption_m3' },
-      { label: 'Total Waste Water', field: 'total_waste_water_m3' },
+      { label: 'CHART.INDICATOR_TOTAL_WASTE', field: 'total_water_consumption_m3' },
+      { label: 'CHART.INDICATOR_TOTAL_WASTE_WATER', field: 'total_waste_water_m3' },
     ],
     energy: [
-      { label: 'Total Electricity Consumption', field: 'total_electricity_consumption_mwh' },
-      { label: 'Renewable Electricity Consumption', field: 'total_electricity_consumption_renewable_mwh' },
-      { label: 'Total Fuel Consumption', field: 'total_fuel_consumption_mwh' },
-      { label: 'Renewable Fuel Consumption', field: 'total_fuel_consumption_renewable_mwh' },
-      { label: 'Total Energy Consumption', field: 'total_energy_consumption_mwh' },
-      { label: 'Renewable Energy Consumption', field: 'total_energy_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_ELECTRICITY', field: 'total_electricity_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_ELECTRICITY', field: 'total_electricity_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_FUEL', field: 'total_fuel_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_FUEL', field: 'total_fuel_consumption_renewable_mwh' },
+      { label: 'CHART.TOTAL_ENERGY', field: 'total_energy_consumption_mwh' },
+      { label: 'CHART.RENEWABLE_ENERGY', field: 'total_energy_consumption_renewable_mwh' },
     ],
   };
 
@@ -101,7 +105,7 @@ export class IndicatorAnalysisComponent implements OnInit {
     return isNaN(value) || value === '-' ? '-' : Number(value).toLocaleString('de-DE');
   }
 
-  constructor(private http: HttpClient, private cdr: ChangeDetectorRef) { }
+  constructor(private http: HttpClient, private cdr: ChangeDetectorRef, private translate: TranslateService) { }
 
   ngOnInit(): void {
     this.loadCompanies();

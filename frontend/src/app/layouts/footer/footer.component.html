@@ -1,10 +1,30 @@
-<footer class="footer-area section_gap">
+<!-- <footer class="footer-area section_gap">
   <div class="container text-center text-white">
     <div class="d-flex justify-content-evenly">
       <a class="text-white" routerLink="/faq">FAQ</a>
       <a class="text-white" routerLink="/impressum">Impressum</a>
       <p class="m-0">&copy; Frankfurt University of Applied Sciences</p>
-      <!-- <div class="col-lg-4 col-sm-12 footer-social">
+      
+    </div>
+  </div>
+</footer> -->
+
+<footer class="footer-area section_gap">
+  <div class="container text-center text-white">
+    <div class="d-flex justify-content-evenly">
+      
+      <a class="text-white" routerLink="/faq">
+        {{ 'FOOTER.FAQ' | translate }}
+      </a>
+      
+      <a class="text-white" routerLink="/impressum">
+        {{ 'FOOTER.IMPRESSUM' | translate }}
+      </a>
+      
+      <p class="m-0">
+        {{ 'FOOTER.COPYRIGHT' | translate }}
+      </p>
+<!-- <div class="col-lg-4 col-sm-12 footer-social">
                 <a href="#"><i class="ti-facebook"></i></a>
                 <a href="#"><i class="ti-twitter"></i></a>
                 <a href="#"><i class="ti-dribbble"></i></a>

@@ -1,12 +1,12 @@
 <div class="tab-container">
   <mat-tab-group [(selectedIndex)]="selectedTabIndex">
-    <mat-tab label="Indicator Analysis">
+    <mat-tab label="{{ 'DASHBOARD.INDICATOR_ANALYSIS_TAB' | translate }}">
       <app-indicator-analysis></app-indicator-analysis>
     </mat-tab>
-    <mat-tab label="Firm Analysis">
+    <mat-tab label="{{ 'DASHBOARD.FIRM_ANALYSIS_TAB' | translate }}">
       <app-firm-analysis></app-firm-analysis>
     </mat-tab>
-    <mat-tab label="Sector Analysis">
+    <mat-tab label="{{ 'DASHBOARD.SECTOR_ANALYSIS_TAB' | translate }}">
       <app-sector-analysis></app-sector-analysis>
     </mat-tab>
   </mat-tab-group>

@@ -1,28 +1,27 @@
 <div class="scrollbar" id="style-1" style="min-height: 100vh; padding: 1.5rem">
-    <h1>Firm Textual Analysis</h1>
+    <h1>{{ 'TEXT_ANALYSIS.MAIN_TITLE' | translate }}</h1>
     <hr>
     <p>
-        In this dashboard, you can visualize the textual analysis of sustainability reports, view distribution of topics,
-        sentiment analysis, most frequent bigrams, and word clouds for selected firms.
+        {{ 'TEXT_ANALYSIS.INTRO_PARA' | translate }}
     </p>
-    <p>Choose Year:</p>
+    <p>{{ 'TEXT_ANALYSIS.CHOOSE_YEAR' | translate }}:</p>
     <select [(ngModel)]="selectedYear" (change)="updateDashboard()">
-        <option value="" disabled selected>Select a year</option>
+        <option value="" disabled selected>{{ 'TEXT_ANALYSIS.SELECT_YEAR' | translate }}</option>
         <option *ngFor="let year of years" [value]="year">{{ year }}</option>
     </select>
 
-    <p>Choose Firm:</p>
+    <p>{{ 'TEXT_ANALYSIS.CHOOSE_FIRM' | translate }}:</p>
     <select [(ngModel)]="selectedFirm" (change)="updateDashboard()">
-        <option value="" disabled selected>Select a firm</option>
+        <option value="" disabled selected>{{ 'TEXT_ANALYSIS.SELECT_FIRM' | translate }}</option>
         <option *ngFor="let firm of firms" [value]="firm">{{ firm }}</option>
     </select>
 
     <div *ngIf="bigramAndWordcloudDataAvailable">
-        <h3>Top 5 Bigrams</h3>
+        <h3>{{ 'TEXT_ANALYSIS.BIGRAMS_TITLE' | translate }}</h3>
         <canvas id="bigramChart"></canvas>
     </div>
 
     <div *ngIf="!bigramAndWordcloudDataAvailable">
-        <p>No data available for the selected firm and year combination.</p>
+        <p>{{ 'TEXT_ANALYSIS.NO_DATA_AVAILABLE' | translate }}</p>
     </div>
 </div>

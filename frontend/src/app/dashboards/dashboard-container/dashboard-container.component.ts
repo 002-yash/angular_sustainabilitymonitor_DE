@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
+import { TranslateService } from "@ngx-translate/core";
 
 @Component({
   selector: 'app-dashboard-container',
@@ -9,7 +10,7 @@ import { ActivatedRoute } from '@angular/router';
 export class DashboardContainerComponent implements OnInit {
   selectedTabIndex = 0;
 
-  constructor(private route: ActivatedRoute) { }
+  constructor(private route: ActivatedRoute, private translate: TranslateService) { }
 
   ngOnInit(): void {
     this.route.queryParams.subscribe(params => {

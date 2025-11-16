@@ -1,0 +1,285 @@
+{
+   "LANG_NAME": {
+    "ENGLISH": "English",
+    "FRANCAIS": "Français",
+    "ESPAGNOL": "Español",
+    "DEUTSCH": "Deutsch",
+    "ITALIANO": "Italiano",
+    "NEDERLANDS": "Nederlands",
+    "CHINESE": "中文",
+    "ARABIC": "العربية"
+  },
+  "NAV": {
+    "ABOUT": "About",
+    "FIRMS": "Firms",
+    "DASHBOARD": "Dashboard",
+    "REPORTS": "PDF Reports",
+    "CONTACT": "Contact"
+  },
+  "FOOTER": {
+    "FAQ": "FAQ",
+    "IMPRESSUM": "Impressum",
+    "COPYRIGHT": "© Frankfurt University of Applied Sciences"
+  },
+  "HOME": {
+    "COMPANIES_SCREENED": "Companies screened",
+    "INDICATORS_COVERED": "Indicators covered",
+    "YEARS_COVERED": "Years covered",
+    "FIRMS_BUTTON": "Firms",
+    "DASHBOARDS_BUTTON": "Dashboards"
+  },
+  "INTRO": {
+    "TITLE_MONITOR": "Sustainability Monitor",
+    "PARA_1": "Sustainability Monitor provides a public repository for corporate sustainability reports and annual financial reports with information about firms’ environmental, social, and governance (ESG) impact for a broad span of firms and years.",
+    "PARA_2": "Because data about firms’ ESG impact can be spread across different formats, such as text, images, or tables, obtaining and analyzing these data is typically not a straightforward task. We rely on state-of-the-art machine learning and artificial intelligence methods to extract quantitative and qualitative data from sustainability reports. Based on these data, we provide interactive dashboards that enable interested stakeholders visualize selected ESG performance indicators, comparing across industries, firms, and years.",
+    "PARA_3": "This portal is part of an academic project at the Engineering and Informatics department of the ",
+    "PARA_4": ". Our vision is to increase transparency for consumers, investors, firms, and policy makers about firms’ ESG goals and performance.",
+    "PARA_5": "Who is behind this initiative? Go to ",
+    "ABOUT_US_LINK": "about us",
+    "PARA_6": " to learn more about our project and the involved team.",
+    "PARA_7": "We welcome support from the community and interested stakeholders to continue developing this portal and improve sustainability data access for informed decision making and research. Would you like to support our project? Please",
+    "CONTACT_US_LINK": "contact us",
+    "PARA_8": " using our contact form or write us at"
+  },
+  "REPORTS": {
+    "TITLE": "What are Sustainability Reports?",
+    "PARA_1": "Sustainability reports are documents in which firms disclose information about their environmental and social impact, as well as on aspects related to their corporate governance. The most common format is PDF files, but sustainability reports may also exist in form of tables or presentation slides. They are typically published once a year or every two years.",
+    "PARA_2": "Not all firms publish sustainability reports. Some prefer to integrate this information in a specific section of their annual financial reports, while others disclose little to no information, as sustainability reporting is still voluntary for many firms.",
+    "PARA_3_PART1": "Firms can use different reporting frameworks or a combination of them, such as the framework from the",
+    "FRAMEWORK_GRI": "(GRI), the",
+    "FRAMEWORK_SASB": "(SASB), the",
+    "FRAMEWORK_TCFD": "(TCFD), or the",
+    "PARA_3_PART2": "(PRI) for the financial services sector. Therefore, comparing the disclosures across different companies and sectors is still very challenging."
+  },
+  "ESG": {
+    "TITLE": "Environmental, Social, and Governance Indicators",
+    "ENVIRONMENTAL_H": "Environmental",
+    "ENV_PARA_1": "In the environmental area, firms may communicate to their stakeholders their current greenhouse gas emissions, water, and energy consumption levels, as well as their medium and long-term goals to reduce their environmental footprint. When measuring their greenhouse gas emissions, firms may consider three different dimensions:",
+    "SCOPE_1_H": "Scope 1",
+    "SCOPE_1_DESC": "emissions: Emissions produced by the firms’ own facilities and activities, for example, their factories or vehicles.",
+    "SCOPE_2_H": "Scope 2",
+    "SCOPE_2_DESC": "emissions: Emissions related to generating the energy the firms consume to execute their activities.",
+    "SCOPE_3_H": "Scope 3",
+    "SCOPE_3_DESC_PART1": "emissions: Emissions related to upstream or downstream activities by other parties in the value chain, for example, firms’ suppliers and distributors, or how the sold products are used. Most companies report on scope 1 emissions but reporting on scope 2 and 3 emissions are progressively more challenging, due to the lack of available data and methodological difficulties in attributing emissions along the value chain.",
+    "SOCIAL_H": "Social",
+    "SOCIAL_PARA_1": "When discussing their social impact, firms may report on several indicators and activities that aim at creating a positive impact on their employees, customers, supply chains, and the communities where they act. These may include indicators and qualitative data about their workforce diversity, employee turnover, or on their investments to develop local communities.",
+    "GOVERNANCE_H": "Governance",
+    "GOVERNANCE_PARA_1": "In the governance area, firms can report on a broad range of internal and external activities, such as their board composition, compliance programs, donations, political contributions, or their share of business in locations with a high corruption index. This portion of the reports typically contains more qualitative data and less indicators that allow stakeholders to quantify firms’ impact and risks."
+  },
+  "EU": {
+    "TITLE": "Sustainability, Reporting, Directives in the European Union",
+    "PARA_1_PART1": "In the European Union (EU), since the passing of the",
+    "PARA_1_PART2": "(NFRD) in 2014, large public-interest firms with more than 500 employees need to report on certain ESG indicators since 2017. This directive was followed by additional guidelines for the",
+    "PARA_2": "in 2017, and complemented with the guidelines for",
+    "PARA_3": "in 2019 and applied to approximately 11,000 firms. However, sustainability reports are mostly still voluntary and hard to compare, as there are many (non-binding) standards available. Therefore, most companies may currently decide whether, what and how to report on their ESG impact. The reported information is rarely validated by an independent third-party.",
+    "PARA_4": "In an effort to expand the scope and increase the comparability of sustainability reports, the European Commission recently adopted a package of measures towards a binding classification system, or taxonomy. These include the Corporate Sustainability Reporting Directive (CSRD), passed in 2021. This directive applies to all publicly listed companies, including small and medium enterprises (SME), which amount to approximately 50.000 firms. Non-European firms with at least one subsidiary or branch in the EU and a local net turnover of €150 million are also subject to this directive.",
+    "PARA_5": "The CSRD establishes mandatory ESG reporting standards and requires that the reported information is audited, which is an important step towards the reliability and accuracy of the ESG indicators. It applies in January 2024 (reporting year 2023) for firms already subject to the NFRD, extends to large companies not currently covered by the NFRD in 2025 and to publicly listed SMEs in 2026.",
+    "PARA_6": "The CSRD is complemented by the Sustainable Finance Disclosure Regulation (SFDR), which applies to the financial services sector and is binding in January 2023. The German Federal Financial Supervisory Authority (BaFin) is also working on a Guideline for Sustainable Funds, which is expected to provide directives for ESG investment funds. The public consultation started in 2021 but the ensuing works have been recently put on hold. Other global efforts to simplify ESG reporting include the consolidation of the",
+    "PARA_7": "(IIRC) and the SASB into the",
+    "PARA_8": "(VRF) in 2021. The VRF was further consolidated with the",
+    "PARA_9": "(CDSB) to establish the",
+    "PARA_10": "(ISSB) in 2022. Its proposed standards also build upon recommendations from the TCFD."
+  },
+  "ABOUT": {
+    "TITLE": "About us",
+    "PARA_1_PART1": "Sustainability Monitor is part of an academic project at the Engineering and Informatics department of the ",
+    "PARA_1_PART2": ", with master students of the program High Integrity Systems.",
+    "PARA_2_PART1": "The project is led by Prof. Gabriela Alves Werb, Ph.D., Professor for Business Information Systems at the ",
+    "PARA_2_PART2": " and Data Science Expert at the Deutsche Bundesbank.",
+    "TEAM_TITLE": "Meet Our Team",
+    "BEHIND_SCENES_TITLE": "Behind the Scenes"
+  },
+  "FIRMS_LIST": {
+    "TITLE": "Firms",
+    "LOAD_MORE": "Load more",
+    "LOADING_TEXT": "Loading more firms..."
+  },
+  "DASHBOARD": {
+    "TITLE": "Dashboard",
+    "INDICATOR_ANALYSIS_NAME": "Indicator Analysis",
+    "INDICATOR_ANALYSIS_DESC": "Deep dive into specific ESG indicators.",
+    "FIRM_ANALYSIS_NAME": "Firm Analysis",
+    "FIRM_ANALYSIS_DESC": "Analyze ESG performance of individual firms.",
+    "SECTOR_ANALYSIS_NAME": "Sector Analysis",
+    "SECTOR_ANALYSIS_DESC": "Compare ESG performance across different sectors.",
+
+    "INDICATOR_ANALYSIS_TAB": "Indicator Analysis",
+    "FIRM_ANALYSIS_TAB": "Firm Analysis",
+    "SECTOR_ANALYSIS_TAB": "Sector Analysis"
+  },
+  "CONTACT": {
+    "TITLE": "Contact us",
+    "PARA_1_PART1": "Thank you for your interest in the Sustainability Monitor project. If you have any questions about our project, data, or results, or if you have suggestions on how we can further improve this open-access platform, please do not hesitate to reach out to us at "
+  },
+  "INDICATOR_DASH": {
+    "SEARCH_PLACEHOLDER": "Search companies...",
+    "OVERVIEW_FOR": "Overview for",
+    "OUT_OF": "out of",
+    "ARE_REPORTED": "indicators are reported",
+    "NO_DATA": "No data available for this category.",
+    "PLEASE_SELECT": "Please select a company to display the graphs.",
+    "EMISSIONS_LBL": "Emissions",
+    "ENERGY_LBL": "Energy Management",
+    "WASTE_LBL": "Waste Management",
+    "WATER_LBL": "Water Management"
+  },
+  "CHART": {
+    "YEAR_TITLE": "Reported Year",
+    "VALUES_TITLE": "Values",
+    "EMISSIONS_Y_AXIS": "Greenhouse Gas Emission (Tonnes)",
+    "ENERGY_Y_AXIS": "Energy Management (MWh)",
+    "WATER_Y_AXIS": "Water Consumption (m³)",
+    "WASTE_Y_AXIS": "Waste Generated (Tonnes)",
+    "SCOPE_1": "Scope 1 Emissions",
+    "SCOPE_2": "Scope 2 Emissions",
+    "SCOPE_3": "Scope 3 Emissions",
+    "TOTAL_EMISSIONS": "Total Emissions",
+    "TOTAL_ELECTRICITY": "Total Electricity Consumption",
+    "RENEWABLE_ELECTRICITY": "Renewable Electricity Consumption",
+    "TOTAL_FUEL": "Total Fuel Consumption",
+    "RENEWABLE_FUEL": "Renewable Fuel Consumption",
+    "TOTAL_ENERGY": "Total Energy Consumption",
+    "RENEWABLE_ENERGY": "Total Renewable Energy Consumption",
+    "WASTE_RECYCLED": "Total Waste Recycled",
+    "TOTAL_WASTE": "Total Waste",
+    "TOTAL_WASTE_WATER": "Total Waste Water",
+    "TOTAL_WATER": "Total Water Consumption",
+
+    "BIGRAM_FREQUENCY": "Bigram Frequency",
+    "BIGRAMS_AXIS": "Bigrams",
+    "FREQUENCY_AXIS": "Frequency",
+    
+    "INDICATOR_SCOPE_1": "Scope 1",
+    "INDICATOR_SCOPE_2": "Scope 2",
+    "INDICATOR_SCOPE_3": "Scope 3",
+    "TOTAL": "Total",
+    "INDICATOR_TOTAL_WASTE": "Total Waste",
+    "RECYCLED_WASTE": "Recycled Waste",
+    "TOTAL_WATER_CONSUMPTION": "Total Water Consumption",
+    "INDICATOR_TOTAL_WASTE_WATER": "Total Waste Water",
+    "TOTAL_ELECTRICITY_CONSUMPTION": "Total Electricity Consumption",
+    "RENEWABLE_ELECTRICITY_CONSUMPTION": "Renewable Electricity Consumption",
+    "TOTAL_FUEL_CONSUMPTION": "Total Fuel Consumption",
+    "RENEWABLE_FUEL_CONSUMPTION": "Renewable Fuel Consumption",
+    "TOTAL_ENERGY_CONSUMPTION": "Total Energy Consumption",
+    "RENEWABLE_ENERGY_CONSUMPTION": "Renewable Energy Consumption"
+  },
+  "TEXT_ANALYSIS": {
+    "MAIN_TITLE": "Firm Textual Analysis",
+    "INTRO_PARA": "In this dashboard, you can visualize the textual analysis of sustainability reports, view distribution of topics, sentiment analysis, most frequent bigrams, and word clouds for selected firms.",
+    "CHOOSE_YEAR": "Choose Year",
+    "SELECT_YEAR": "Select a year",
+    "CHOOSE_FIRM": "Choose Firm",
+    "SELECT_FIRM": "Select a firm",
+    "BIGRAMS_TITLE": "Top 5 Bigrams",
+    "NO_DATA_AVAILABLE": "No data available for the selected firm and year combination."
+  },
+  "INDICATOR_TABLE": {
+    "SELECT_CATEGORY_LBL": "Select Indicator Category",
+    "SELECT_CATEGORY_PLACEHOLDER": "Select a Category",
+    "CLEAR_FILTERS": "Clear All Filters",
+    "EMISSIONS_DISPLAY": "Greenhouse Gas Emissions (tonnes)",
+    "WASTE_DISPLAY": "Waste Management (tonnes)",
+    "WATER_DISPLAY": "Water Management (m³)",
+    "ENERGY_DISPLAY": "Energy Management (mwh)",
+    "EMISSIONS_LBL": "Greenhouse Gas Emissions (tonnes)",
+    "WASTE_LBL": "Waste Management (tonnes)",
+    "WATER_LBL": "Water Management (m³)",
+    "ENERGY_LBL": "Energy Management (mwh)",
+    "COMPANY_NAME": "Company Name",
+    "YEAR": "Year",
+    "SECTOR": "Sector",
+    "FILTER_COMPANY_PLACEHOLDER": "Filter by company",
+    "FILTER_YEAR_PLACEHOLDER": "Filter by year",
+    "FILTER_SECTOR_PLACEHOLDER": "Filter by sector"
+  },
+  "SECTOR_DASH": {
+    "TITLE": "Sector Analysis",
+    
+    "SELECT_SECTOR_LBL": "Select Sector",
+    "SELECT_SECTOR_PLACEHOLDER": "Select a sector",
+    "ALL_SECTORS": "All Sectors",
+    
+    "SELECT_FIRM_LBL": "Select Firm",
+    "SELECT_FIRMS_PLACEHOLDER": "Select Firms",
+    
+    "SELECT_INDICATOR_CAT_LBL": "Select Indicator Category",
+    "SELECT_INDICATOR_CAT_PLACEHOLDER": "Select an Indicator Category",
+    
+    "SELECT_INDICATOR_LBL": "Select Indicator",
+    "SELECT_INDICATOR_PLACEHOLDER": "Select an Indicator",
+    
+    "NO_SELECTION_MSG": "Please select a company and an indicator to display the graph."
+  },
+  "FIRM_DETAILS": {
+    "REPORTS_TITLE": "PDF Reports",
+    "VIEW_MORE_BUTTON": "View more",
+    "NO_REPORTS_AVAILABLE": "Oops, we currently have no PDF reports available for this firm. Check back later!",
+    "NO_DESCRIPTION": "No description available."
+  },
+  "REPOSITORY": {
+    "TITLE": "Company Reports",
+    "LOADING_MESSAGE": "Loading reports...",
+    "SEARCH_PLACEHOLDER": "Search companies...",
+    "PREVIOUS": "Previous",
+    "NEXT": "Next",
+    "PAGE": "Page",
+    "OF": "of"
+  },
+  "IMPRESSUM": {
+    "MAIN_TITLE": "Sustainability Monitor",
+    "INTRO_PARA": "Sustainability Monitor pursues the goal to increase transparency in sustainability reporting. Our project provides a public repository for corporate sustainability reports and interactive dashboards with indicators extracted from these documents that measure firms’ Environmental, Social, and Governance (ESG) performance for several firms and years. We use a broad span of state-of-the-art methods to detect, extract, and analyse ESG-related indicators contained in corporate reports, making them available for interested stakeholders.",
+    
+    "LEGAL_NOTICE_TITLE": "Legal Notice",
+    "LEGAL_PARA_1": "This website is provided by the academic project Sustainability Monitor, hosted at the Faculty of Computer Science and Engineering at the Frankfurt University of Applied Sciences, Nibelungenplatz 1 - 60318 Frankfurt am Main.",
+    "LEGAL_PARA_2": "The Frankfurt University of Applied Sciences is a public corporation with legal capacity according to § 1 Abs. 1 of the Hessisches Hochschulgesetz (Hessian Act on Higher Education) in the version from September 14, 2009, last amended by article 1 of the law from November 30, 2015 (DVBl. S. 510). The Frankfurt University of Applied Sciences is legally represented by its President Prof. Dr. Kai-Oliver Schocke.",
+    
+    "CONTACT_TITLE": "Contact Information",
+    "CONTACT_PROJECT_NAME": "Project Sustainability Monitor",
+    "CONTACT_UNIVERSITY": "Frankfurt University of Applied Sciences",
+    "CONTACT_ADDRESS_1": "Nibelungenplatz 1",
+    "CONTACT_ADDRESS_2": "60318 Frankfurt am Main",
+    
+    "DISCLAIMER_TITLE": "Disclaimer",
+    "WEBSITE_CONTENT_TITLE": "Website Content",
+    "CONTENT_PARA_1": "Sustainability Monitor makes an effort to ensure that the information provided on this website is correct and up to date. The project is only liable for its own content to the extent permitted by law. It does not make any warranty that the information and data contained on this website is up-to-date, accurate or complete.",
+    "CONTENT_PARA_2": "Sustainability Monitor is not liable for material or immaterial damages caused directly or indirectly by the use or non-use of the information provided or by the use of incorrect or incomplete information. It may change, amend, delete or temporarily or permanently cease publication of parts of the website or the entire website without prior notice.",
+    
+    "LINKS_TITLE": "References and Links",
+    "LINKS_PARA_1": "Our website may contain links to external content. Sustainability Monitor has no influence on or responsibility for this content. The responsibility for third-party content lies entirely by the respective third-party content provider.",
+    
+    "COPYRIGHT_TITLE": "Copyright and Trademark Law",
+    "COPYRIGHT_PARA_1": "Sustainability Monitor strives to observe the copyrights of the content used throughout the website. We mainly use graphics, audio files, documents, video sequences, and texts created by our project or resort to license-free content. All brand names and trademarks mentioned on the website and possibly protected by third parties are subject without restriction to the provisions of the applicable trademark law and the ownership rights of the respective registered owners.",
+    "COPYRIGHT_PARA_2": "The copyright for any material created by Sustainability Monitor or associated partners is reserved. Any duplication or use of objects such as graphics, audio files, documents, video sequences, and texts in other electronic or printed publications is not permitted without Sustainability Monitor’s agreement.",
+    
+    "DATA_PROTECTION_TITLE": "Data Protection",
+    "DATA_PROTECTION_PARA_1": "The input of personal or business data (email addresses, name, addresses) to contact the project team through the available contact form is voluntary. In this case, the data used to contact us will be only visible to the project team and will not be shared with third parties.",
+    
+    "LEGAL_VALIDITY_TITLE": "Legal Validity",
+    "LEGAL_VALIDITY_PARA_1": "This disclaimer is to be regarded as part of Sustainability Monitor’s website. If sections or individual terms of this statement are not legal, current, or correct, the content or validity of the other parts remain uninfluenced."
+  },
+  "PAGINATOR": {
+    "ITEMS_PER_PAGE": "Items per page:",
+    "NEXT_PAGE": "Next page",
+    "PREVIOUS_PAGE": "Previous page",
+    "FIRST_PAGE": "First page",
+    "LAST_PAGE": "Last page",
+    "RANGE_LABEL": "{{start}} - {{end}} of {{length}}",
+    "RANGE_LABEL_DEFAULT": "0 of {{length}}"
+  },
+  "FAQ": {
+    "MAIN_TITLE": "FAQ",
+    
+    "Q1_TITLE": "Why are ESG aspects important to firms?",
+    "Q1_ANSWER": "ESG (Environmental, Social, and Governance) aspects have become increasingly important for consumers and investors. Firms need to think not only of stakeholders who value their financial performance but also of those who want to understand their positive and negative contributions to sustainability. Policymakers worldwide are also reacting and requiring firms to disclose information about their ESG performance. As a result, understanding and improving their ESG footprint became a priority for many firms. Building a sustainable business helps firms to create long-term value for their stakeholders.",
+    
+    "Q2_TITLE": "How does environmental, social, and corporate governance influence risk management?",
+    "Q2_ANSWER": "A sound risk management plan is structured and must cover relevant processes and risk sources that are both internal and external to the organization. Many economic, environmental, geopolitical, technological, and social forces create risks that can affect firm's performance. Proactively identifying and managing these risks is critical for a firm's long-term success.",
+    
+    "Q3_TITLE": "What are PRIs?",
+    "Q3_ANSWER": "The United Nations Principles for Responsible Investment (PRI) is an international network of financial institutions that promotes the integration of environmental, social, and governance (ESG) aspects into investment decisions. The PRI reporting is the largest global project on responsible investment. Signatories must report annually on their responsible investment activities and follow six principles to promote a more sustainable global financial system.",
+    
+    "Q4_TITLE": "Why measure Scope 1, 2, and 3 emissions?",
+    "Q4_ANSWER": "There are several benefits associated with measuring and reporting emissions at different levels. Firms can use this information to communicate with stakeholders and identify opportunities to increase resource efficiency in their processes and supply chain. By analyzing their emissions footprint and understanding their main drivers, firms can also foster innovation, such as the development of new products, services, or business models. For many firms, Scope 3 emissions represent the most significant impact. They are, however, much more challenging to measure, as they require information about emissions along the entire value chain."
+  }
+}

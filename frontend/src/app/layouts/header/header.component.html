@@ -2,39 +2,63 @@
   <div class="main_menu">
     <nav class="navbar navbar-expand-lg navbar-light">
       <div class="container">
-        <a class="navbar-brand logo_h" routerLink="/" (click)="scrollToElement('home')"
-          ><img src="assets/img/logo.png" alt="" height="41px"
-        /></a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-toggle="collapse"
-          data-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
+        <a class="navbar-brand logo_h" routerLink="/" (click)="scrollToElement('home')"><img src="assets/img/logo.png"
+            alt="" height="41px" /></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
           <span class="icon-bar"></span> <span class="icon-bar"></span>
           <span class="icon-bar"></span>
         </button>
 
         <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
           <ul class="nav navbar-nav menu_nav ml-auto">
+            
             <li class="nav-item">
-              <a class="nav-link" routerLink="/" (click)="scrollToElement('about-us')">About</a>
+              <a class="nav-link" routerLink="/" (click)="scrollToElement('about-us')">
+                {{ 'NAV.ABOUT' | translate }} 
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" routerLink="/" (click)="scrollToElement('firms')">Firms</a>
+              <a class="nav-link" routerLink="/" (click)="scrollToElement('firms')">
+                {{ 'NAV.FIRMS' | translate }} 
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" [routerLink]="'dashboard'">Dashboard</a>
+              <a class="nav-link" [routerLink]="'dashboard'">
+                {{ 'NAV.DASHBOARD' | translate }} 
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" [routerLink]="'repository/view'">PDF Reports</a>
+              <a class="nav-link" [routerLink]="'repository/view'">
+                {{ 'NAV.REPORTS' | translate }} 
+              </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" routerLink="/" (click)="scrollToElement('contact-us')">Contact</a>
+              <a class="nav-link" routerLink="/" (click)="scrollToElement('contact-us')">
+                {{ 'NAV.CONTACT' | translate }} 
+              </a>
             </li>
+            <li class="navItemAlignFlex">
+              <div class="languagePicker">
+                <div ngbDropdown class="dropdown">
+
+                  <button class="dropdown-toggle custom-yellow-btn" type="button" id="languageSelect" ngbDropdownToggle
+                    aria-haspopup="true" aria-expanded="false">
+
+                    {{ selectedLanguage }} <svg aria-hidden="true" focusable="false" data-prefix="fas"
+                      data-icon="angle-down" viewBox="0 0 448 512" >
+                      </svg>
+                  </button>
+
+                  <div ngbDropdownMenu aria-labelledby="languageSelect" class="dropdown-menu custom-dropdown-menu">
+                    <button *ngFor="let lang of languages" ngbDropdownItem (click)="selectLanguage(lang.name)"
+                      [class.active]="lang.name === selectedLanguage"> {{ lang.name }}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </li>
+
           </ul>
         </div>
       </div>

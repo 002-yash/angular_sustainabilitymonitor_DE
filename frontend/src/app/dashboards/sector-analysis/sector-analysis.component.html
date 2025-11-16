@@ -1,5 +1,5 @@
 <div class="scrollbar" id="style-1" width="99%" style="min-height: 100vh; padding: 1.5rem">
-  <h1>Sector Analysis</h1>
+  <h1>{{ 'SECTOR_DASH.TITLE' | translate }}</h1>
 
   <!-- Controls -->
   <!-- <div class="sectorDropdownLabel">
@@ -12,16 +12,16 @@
     </select>
   </div> -->
   <div class="sectorDropdownLabel"> 
-    <label for="sectorDropdown" class="sectorLabel">Select Sector:</label>
+    <label for="sectorDropdown" class="sectorLabel">{{ 'SECTOR_DASH.SELECT_SECTOR_LBL' | translate }}:</label>
     <mat-form-field appearance="outline" [ngClass]="'sectorDropdown'">
       <mat-select
         [(value)]="selectedSector"
         (selectionChange)="onSectorSelect($event.value)"
         (openedChange)="isSectorDropdownOpen = $event"
-        placeholder="Select a sector"
+        placeholder="{{ 'SECTOR_DASH.SELECT_SECTOR_PLACEHOLDER' | translate }}"
         [disableOptionCentering]="true"
       >
-        <mat-option [value]="null">All Sectors</mat-option>
+        <mat-option [value]="null">{{ 'SECTOR_DASH.ALL_SECTORS' | translate }}</mat-option>
         <mat-option *ngFor="let sector of sectors" [value]="sector">{{ sector }}</mat-option>
       </mat-select>
     </mat-form-field>
@@ -30,9 +30,9 @@
     <div class="controls-wrapper" [ngClass]="{ 'dropdown-shift': isSectorDropdownOpen }">
       <div class="form-row">
         <div class="form-group">
-          <label class="d-none d-md-block" for="sectorDropdown">Select Firm:</label>
+          <label class="d-none d-md-block" for="sectorDropdown">{{ 'SECTOR_DASH.SELECT_FIRM_LBL' | translate }}:</label>
           <mat-form-field appearance="outline" class="full-width">
-            <mat-select [formControl]="selectedCompanies1" placeholder="Select Firms" multiple
+            <mat-select [formControl]="selectedCompanies1" placeholder="{{ 'SECTOR_DASH.SELECT_FIRMS_PLACEHOLDER' | translate }}" multiple
               (selectionChange)="onSelectionChange(selectedCompanies1.value)" [disableOptionCentering]="true">
               <mat-option *ngFor="let company of filteredCompanies1" [value]="company">
                 {{ company }}
@@ -50,25 +50,25 @@
         </div>
 
         <div class="form-group">
-          <label class="d-none d-md-block" for="indicatorCategoryDropdown">Select Indicator Category:</label>
+          <label class="d-none d-md-block" for="indicatorCategoryDropdown">{{ 'SECTOR_DASH.SELECT_INDICATOR_CAT_LBL' | translate }}:</label>
           <select id="selectedIndicatorCategory" class="styled-select styled-select-category full-width"
             [(ngModel)]="selectedIndicatorCategory" (change)="onIndicatorCategoryChange(selectedIndicatorCategory)"
             [ngClass]="{ 'placeholder-selected': !selectedIndicatorCategory }">
-            <option [ngValue]="null" disabled selected hidden>Select an Indicator Category</option>
-            <option [ngValue]="'emissions'">Greenhouse Gas Emissions (tonnes)</option>
-            <option [ngValue]="'waste'">Waste Management (tonnes)</option>
-            <option [ngValue]="'water'">Water Management (m³)</option>
-            <option [ngValue]="'energy'">Energy Management (mwh)</option>
+            <option [ngValue]="null" disabled selected hidden>{{ 'SECTOR_DASH.SELECT_INDICATOR_CAT_PLACEHOLDER' | translate }}</option>
+            <option [ngValue]="'emissions'">{{ 'INDICATOR_TABLE.EMISSIONS_LBL' | translate }}</option>
+            <option [ngValue]="'waste'">{{ 'INDICATOR_TABLE.WASTE_LBL' | translate }}</option>
+            <option [ngValue]="'water'">{{ 'INDICATOR_TABLE.WATER_LBL' | translate }}</option>
+            <option [ngValue]="'energy'">{{ 'INDICATOR_TABLE.ENERGY_LBL' | translate }}</option>
           </select>
         </div>
 
         <div class="form-group">
-          <label class="d-none d-md-block" for="indicator">Select Indicator:</label>
+          <label class="d-none d-md-block" for="indicator">{{ 'SECTOR_DASH.SELECT_INDICATOR_LBL' | translate }}:</label>
           <mat-form-field appearance="outline" class="full-width">
             <mat-select [(value)]="selectedIndicator" (selectionChange)="onIndicatorChange()"
-              placeholder="Select an Indicator">
+              placeholder="{{ 'SECTOR_DASH.SELECT_INDICATOR_PLACEHOLDER' | translate }}">
               <mat-option *ngFor="let indicator of availableIndicators" [value]="indicator.field">
-                {{ indicator.label }}
+                {{ indicator.label | translate }}
               </mat-option>
             </mat-select>
           </mat-form-field>
@@ -85,6 +85,6 @@
 
   <!-- No Selection -->
   <ng-template #noSelection>
-    <p>Please select a company and an indicator to display the graph.</p>
+    <p>{{ 'SECTOR_DASH.NO_SELECTION_MSG' | translate }}</p>
   </ng-template>
 </div>

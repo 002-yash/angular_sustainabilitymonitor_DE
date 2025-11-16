@@ -8,6 +8,8 @@ import {
   faFile,
 } from "@fortawesome/free-solid-svg-icons";
 
+import { TranslateService } from "@ngx-translate/core";
+
 interface Report {
   report_id: number;
   company_id: number;
@@ -37,7 +39,7 @@ export class RepositoryViewComponent implements OnInit {
   faFile = faFile;
   isLoading: boolean = true;
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient,private translate: TranslateService) {}
 
   ngOnInit(): void {
     this.fetchReports();

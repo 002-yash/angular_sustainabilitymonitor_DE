@@ -1,0 +1,290 @@
+{
+   "LANG_NAME": {
+    "ENGLISH": "Englisch",
+    "FRANCAIS": "Französisch",
+    "ESPAGNOL": "Spanisch",
+    "DEUTSCH": "Deutsch",
+    "ITALIANO": "Italienisch",
+    "NEDERLANDS": "Niederländisch",
+    "CHINESE": "Chinesisch",
+    "ARABIC": "Arabisch"
+  },
+  "NAV": {
+    "ABOUT": "Über uns",
+    "FIRMS": "Firmen",
+    "DASHBOARD": "Instrumententafel",
+    "REPORTS": "PDF-Berichte",
+    "CONTACT": "Kontakt"
+  },
+"FOOTER": {
+    "FAQ": "Häufig gestellte Fragen",
+    "IMPRESSUM": "Impressum",
+    "COPYRIGHT": "© Frankfurt University of Applied Sciences"
+  },
+  "HOME": {
+    "COMPANIES_SCREENED": "Unternehmen gescreent",
+    "INDICATORS_COVERED": "Indikatoren abgedeckt",
+    "YEARS_COVERED": "Jahre abgedeckt",
+    "FIRMS_BUTTON": "Firmen",
+    "DASHBOARDS_BUTTON": "Dashboards"
+  },
+  "INTRO": {
+    "TITLE_MONITOR": "Nachhaltigkeitsmonitor",
+    "PARA_1": "Der Nachhaltigkeitsmonitor bietet ein öffentliches Repository für Nachhaltigkeitsberichte und jährliche Finanzberichte von Unternehmen mit Informationen über deren Auswirkungen auf Umwelt, Soziales und Unternehmensführung (ESG) über eine breite Palette von Unternehmen und Jahren hinweg.",
+    "PARA_2": "Da die Daten zu den ESG-Auswirkungen von Unternehmen in verschiedenen Formaten vorliegen können, wie z. B. Text, Bilder oder Tabellen, ist die Beschaffung und Analyse dieser Daten in der Regel keine einfache Aufgabe. Wir stützen uns auf modernste Methoden des maschinellen Lernens und der künstlichen Intelligenz, um quantitative und qualitative Daten aus Nachhaltigkeitsberichten zu extrahieren. Basierend auf diesen Daten stellen wir interaktive Dashboards bereit, mit denen interessierte Stakeholder ausgewählte ESG-Leistungsindikatoren visualisieren und Vergleiche zwischen Branchen, Unternehmen und Jahren anstellen können.",
+    "PARA_3": "Dieses Portal ist Teil eines akademischen Projekts am Fachbereich Ingenieurwesen und Informatik der ",
+    "PARA_4": ". Unsere Vision ist es, die Transparenz für Verbraucher, Investoren, Unternehmen und politische Entscheidungsträger bezüglich der ESG-Ziele und -Leistung von Unternehmen zu erhöhen.",
+    "PARA_5": "Wer steckt hinter dieser Initiative? Gehen Sie zu ",
+    "ABOUT_US_LINK": "Über uns",
+    "PARA_6": ", um mehr über unser Projekt und das beteiligte Team zu erfahren.",
+    "PARA_7": "Wir freuen uns über die Unterstützung der Community und interessierter Stakeholder, um dieses Portal weiterzuentwickeln und den Zugang zu Nachhaltigkeitsdaten für fundierte Entscheidungsfindung und Forschung zu verbessern. Möchten Sie unser Projekt unterstützen? Bitte ",
+    "CONTACT_US_LINK": "kontaktieren Sie uns",
+    "PARA_8": " über unser Kontaktformular oder schreiben Sie uns an"
+  },
+  "REPORTS": {
+    "TITLE": "Was sind Nachhaltigkeitsberichte?",
+    "PARA_1": "Nachhaltigkeitsberichte sind Dokumente, in denen Unternehmen Informationen über ihre ökologischen und sozialen Auswirkungen sowie über Aspekte der Unternehmensführung offenlegen. Das gängigste Format sind PDF-Dateien, aber Nachhaltigkeitsberichte können auch in Form von Tabellen oder Präsentationsfolien vorliegen. Sie werden in der Regel einmal jährlich oder alle zwei Jahre veröffentlicht.",
+    "PARA_2": "Nicht alle Firmen veröffentlichen Nachhaltigkeitsberichte. Einige ziehen es vor, diese Informationen in einen bestimmten Abschnitt ihrer jährlichen Finanzberichte zu integrieren, während andere nur wenige oder gar keine Informationen offenlegen, da die Nachhaltigkeitsberichterstattung für viele Unternehmen noch freiwillig ist.",
+    "PARA_3_PART1": "Unternehmen können verschiedene Berichtsrahmen oder eine Kombination davon verwenden, wie den Rahmen der",
+    "FRAMEWORK_GRI": "(GRI), des",
+    "FRAMEWORK_SASB": "(SASB), der",
+    "FRAMEWORK_TCFD": "(TCFD), oder der",
+    "PARA_3_PART2": "(PRI) für den Finanzdienstleistungssektor. Daher ist der Vergleich der Offenlegungen zwischen verschiedenen Unternehmen und Sektoren immer noch sehr schwierig."
+  },
+  "ESG": {
+    "TITLE": "Umwelt-, Sozial- und Governance-Indikatoren",
+    "ENVIRONMENTAL_H": "Umwelt",
+    "ENV_PARA_1": "Im Umweltbereich können Unternehmen ihren Stakeholdern ihre aktuellen Treibhausgasemissionen, ihren Wasser- und Energieverbrauch sowie ihre mittel- und langfristigen Ziele zur Reduzierung ihres ökologischen Fußabdrucks mitteilen. Bei der Messung ihrer Treibhausgasemissionen können Unternehmen drei verschiedene Dimensionen berücksichtigen:",
+    "SCOPE_1_H": "Scope 1",
+    "SCOPE_1_DESC": "Emissionen: Emissionen, die durch eigene Anlagen und Aktivitäten des Unternehmens verursacht werden, z. B. deren Fabriken oder Fahrzeuge.",
+    "SCOPE_2_H": "Scope 2",
+    "SCOPE_2_DESC": "Emissionen: Emissionen im Zusammenhang mit der Erzeugung der Energie, die Unternehmen für ihre Aktivitäten verbrauchen.",
+    "SCOPE_3_H": "Scope 3",
+    "SCOPE_3_DESC_PART1": "Emissionen: Emissionen im Zusammenhang mit vor- oder nachgelagerten Aktivitäten anderer Parteien in der Wertschöpfungskette, z. B. Lieferanten und Distributoren von Unternehmen oder die Nutzung der verkauften Produkte. Die meisten Unternehmen berichten über Scope-1-Emissionen, aber die Berichterstattung über Scope-2- und 3-Emissionen wird aufgrund des Mangels an verfügbaren Daten und methodischen Schwierigkeiten bei der Zuordnung von Emissionen entlang der Wertschöpfungskette zunehmend schwieriger.",
+    "SOCIAL_H": "Soziales",
+    "SOCIAL_PARA_1": "Bei der Erörterung ihrer sozialen Auswirkungen können Unternehmen über verschiedene Indikatoren und Aktivitäten berichten, die darauf abzielen, eine positive Wirkung auf ihre Mitarbeiter, Kunden, Lieferketten und die Gemeinschaften, in denen sie tätig sind, zu erzielen. Dazu können Indikatoren und qualitative Daten zur Diversität der Belegschaft, zur Mitarbeiterfluktuation oder zu ihren Investitionen in die Entwicklung lokaler Gemeinschaften gehören.",
+    "GOVERNANCE_H": "Unternehmensführung (Governance)",
+    "GOVERNANCE_PARA_1": "Im Bereich Governance können Unternehmen über ein breites Spektrum interner und externer Aktivitäten berichten, wie z. B. die Zusammensetzung ihres Vorstands, Compliance-Programme, Spenden, politische Beiträge oder ihren Geschäftsanteil an Standorten mit hohem Korruptionsindex. Dieser Teil der Berichte enthält in der Regel mehr qualitative Daten und weniger Indikatoren, die es Stakeholdern ermöglichen, die Auswirkungen und Risiken von Unternehmen zu quantifizieren."
+  },
+  "EU": {
+    "TITLE": "Nachhaltigkeit, Berichterstattung, Richtlinien in der Europäischen Union",
+    "PARA_1_PART1": "In der Europäischen Union (EU) müssen große Unternehmen von öffentlichem Interesse mit mehr als 500 Mitarbeitern seit der Verabschiedung der",
+    "PARA_1_PART2": "(NFRD) im Jahr 2014 seit 2017 über bestimmte ESG-Indikatoren berichten. Dieser Richtlinie folgten 2017 zusätzliche Leitlinien für die",
+    "PARA_2": "und wurde 2019 durch die Leitlinien für die",
+    "PARA_3": "ergänzt und galt für etwa 11.000 Unternehmen. Die Nachhaltigkeitsberichte sind jedoch größtenteils immer noch freiwillig und schwer vergleichbar, da viele (unverbindliche) Standards verfügbar sind. Daher entscheiden die meisten Unternehmen derzeit selbst, ob, was und wie sie über ihre ESG-Auswirkungen berichten. Die gemeldeten Informationen werden selten von einem unabhängigen Dritten validiert.",
+    "PARA_4": "Um den Umfang zu erweitern und die Vergleichbarkeit von Nachhaltigkeitsberichten zu erhöhen, hat die Europäische Kommission kürzlich ein Maßnahmenpaket für ein verbindliches Klassifizierungssystem, die Taxonomie, verabschiedet. Dazu gehört die 2021 verabschiedete Corporate Sustainability Reporting Directive (CSRD). Diese Richtlinie gilt für alle börsennotierten Unternehmen, einschließlich kleiner und mittlerer Unternehmen (KMU), was etwa 50.000 Unternehmen betrifft. Nicht-europäische Unternehmen mit mindestens einer Tochtergesellschaft oder Niederlassung in der EU und einem lokalen Nettoumsatz von 150 Millionen Euro unterliegen ebenfalls dieser Richtlinie.",
+    "PARA_5": "Die CSRD legt verbindliche ESG-Berichtsstandards fest und verlangt, dass die gemeldeten Informationen geprüft werden, was ein wichtiger Schritt hin zur Zuverlässigkeit und Genauigkeit der ESG-Indikatoren ist. Sie gilt ab Januar 2024 (Berichtsjahr 2023) für Unternehmen, die bereits der NFRD unterliegen, und wird 2025 auf große Unternehmen, die derzeit nicht von der NFRD erfasst werden, und 2026 auf börsennotierte KMU ausgeweitet.",
+    "PARA_6": "Die CSRD wird ergänzt durch die Sustainable Finance Disclosure Regulation (SFDR), die für den Finanzdienstleistungssektor gilt und im Januar 2023 verbindlich wird. Die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) arbeitet ebenfalls an einer Leitlinie für nachhaltige Fonds, die voraussichtlich Richtlinien für ESG-Investmentfonds enthalten wird. Die öffentliche Konsultation begann 2021, die weiteren Arbeiten wurden jedoch kürzlich ausgesetzt. Weitere globale Bemühungen zur Vereinfachung der ESG-Berichterstattung umfassen die Konsolidierung des",
+    "PARA_7": "(IIRC) und des SASB zur",
+    "PARA_8": "(VRF) im Jahr 2021. Die VRF wurde im Jahr 2022 weiter mit dem",
+    "PARA_9": "(CDSB) konsolidiert, um das",
+    "PARA_10": "(ISSB) zu gründen. Die vorgeschlagenen Standards bauen ebenfalls auf Empfehlungen der TCFD auf."
+  },
+  "ABOUT": {
+    "TITLE": "Über uns",
+    "PARA_1_PART1": "Der Nachhaltigkeitsmonitor ist Teil eines akademischen Projekts am Fachbereich Ingenieurwesen und Informatik der ",
+    "PARA_1_PART2": ", mit Masterstudenten des Programms High Integrity Systems.",
+    "PARA_2_PART1": "Das Projekt wird von Prof. Dr. Gabriela Alves Werb, Professorin für Wirtschaftsinformatik an der ",
+    "PARA_2_PART2": " und Data Science Expertin bei der Deutschen Bundesbank geleitet.",
+    "TEAM_TITLE": "Lernen Sie unser Team kennen",
+    "BEHIND_SCENES_TITLE": "Hinter den Kulissen"
+  },
+  "FIRMS_LIST": {
+    "TITLE": "Firmen",
+    "LOAD_MORE": "Mehr laden",
+    "LOADING_TEXT": "Weitere Firmen werden geladen..."
+  },
+  "DASHBOARD": {
+    "TITLE": "Instrumententafel",
+    "INDICATOR_ANALYSIS_NAME": "Indikatorenanalyse",
+    "INDICATOR_ANALYSIS_DESC": "Detaillierte Untersuchung spezifischer ESG-Indikatoren.",
+    "FIRM_ANALYSIS_NAME": "Firmenanalyse",
+    "FIRM_ANALYSIS_DESC": "Analyse der ESG-Leistung einzelner Unternehmen.",
+    "SECTOR_ANALYSIS_NAME": "Sektoranalyse",
+    "SECTOR_ANALYSIS_DESC": "Vergleich der ESG-Leistung in verschiedenen Sektoren.",
+
+    "INDICATOR_ANALYSIS_TAB": "Indikatorenanalyse",
+    "FIRM_ANALYSIS_TAB": "Firmenanalyse",
+    "SECTOR_ANALYSIS_TAB": "Sektoranalyse"
+  },
+  "CONTACT": {
+    "TITLE": "Kontakt",
+    "PARA_1_PART1": "Vielen Dank für Ihr Interesse am Sustainability Monitor Projekt. Wenn Sie Fragen zu unserem Projekt, unseren Daten oder Ergebnissen haben oder Vorschläge zur weiteren Verbesserung dieser Open-Access-Plattform machen möchten, zögern Sie bitte nicht, uns unter "
+  },
+  "INDICATOR_DASH": {
+    "SEARCH_PLACEHOLDER": "Suche Unternehmen...",
+    "OVERVIEW_FOR": "Übersicht für",
+    "OUT_OF": "von",
+    "ARE_REPORTED": "Indikatoren sind gemeldet",
+    "NO_DATA": "Keine Daten für diese Kategorie verfügbar.",
+    "PLEASE_SELECT": "Bitte wählen Sie ein Unternehmen, um die Grafiken anzuzeigen.",
+    "EMISSIONS_LBL": "Emissionen",
+    "ENERGY_LBL": "Energiemanagement",
+    "WASTE_LBL": "Abfallwirtschaft",
+    "WATER_LBL": "Wassermanagement"
+  },
+  "CHART": {
+    "YEAR_TITLE": "Berichtsjahr",
+    "VALUES_TITLE": "Werte",
+    "EMISSIONS_Y_AXIS": "Treibhausgasemission (Tonnen)",
+    "ENERGY_Y_AXIS": "Energiemanagement (MWh)",
+    "WATER_Y_AXIS": "Wasserverbrauch (m³)",
+    "WASTE_Y_AXIS": "Erzeugter Abfall (Tonnen)",
+    "SCOPE_1": "Scope 1 Emissionen",
+    "SCOPE_2": "Scope 2 Emissionen",
+    "SCOPE_3": "Scope 3 Emissionen",
+    "TOTAL_EMISSIONS": "Gesamtemissionen",
+    "TOTAL_ELECTRICITY": "Gesamter Stromverbrauch",
+    "RENEWABLE_ELECTRICITY": "Erneuerbarer Stromverbrauch",
+    "TOTAL_FUEL": "Gesamtbrennstoffverbrauch",
+    "RENEWABLE_FUEL": "Erneuerbarer Brennstoffverbrauch",
+    "TOTAL_ENERGY": "Gesamtenergieverbrauch",
+    "RENEWABLE_ENERGY": "Gesamter erneuerbarer Energieverbrauch",
+    "WASTE_RECYCLED": "Gesamter recycelter Abfall",
+    "TOTAL_WASTE": "Gesamter Abfall",
+    "TOTAL_WASTE_WATER": "Gesamtes Abwasser",
+    "TOTAL_WATER": "Gesamter Wasserverbrauch",
+
+    "BIGRAM_FREQUENCY": "Bigramm-Häufigkeit",
+    "BIGRAMS_AXIS": "Bigramme",
+    "FREQUENCY_AXIS": "Häufigkeit",
+
+    "INDICATOR_SCOPE_1": "Scope 1",
+    "INDICATOR_SCOPE_2": "Scope 2",
+    "INDICATOR_SCOPE_3": "Scope 3",
+    "TOTAL": "Gesamt",
+    "INDICATOR_TOTAL_WASTE": "Gesamtabfall",
+    "RECYCLED_WASTE": "Recycelter Abfall",
+    "TOTAL_WATER_CONSUMPTION": "Gesamtwasserverbrauch",
+    "INDICATOR_TOTAL_WASTE_WATER": "Gesamtabwasser",
+    "TOTAL_ELECTRICITY_CONSUMPTION": "Gesamtstromverbrauch",
+    "RENEWABLE_ELECTRICITY_CONSUMPTION": "Erneuerbarer Stromverbrauch",
+    "TOTAL_FUEL_CONSUMPTION": "Gesamtbrennstoffverbrauch",
+    "RENEWABLE_FUEL_CONSUMPTION": "Erneuerbarer Brennstoffverbrauch",
+    "TOTAL_ENERGY_CONSUMPTION": "Gesamtenergieverbrauch",
+    "RENEWABLE_ENERGY_CONSUMPTION": "Erneuerbarer Energieverbrauch"
+  
+  },
+  "TEXT_ANALYSIS": {
+    "MAIN_TITLE": "Textanalyse der Firma",
+    "INTRO_PARA": "In diesem Dashboard können Sie die Textanalyse von Nachhaltigkeitsberichten visualisieren, die Verteilung von Themen, die Stimmungsanalyse, die häufigsten Bigramme und Wortwolken für ausgewählte Unternehmen anzeigen.",
+    "CHOOSE_YEAR": "Jahr auswählen",
+    "SELECT_YEAR": "Ein Jahr auswählen",
+    "CHOOSE_FIRM": "Unternehmen auswählen",
+    "SELECT_FIRM": "Ein Unternehmen auswählen",
+    "BIGRAMS_TITLE": "Top 5 Bigramme",
+    "NO_DATA_AVAILABLE": "Für die ausgewählte Kombination aus Unternehmen und Jahr sind keine Daten verfügbar."
+  },
+  "INDICATOR_TABLE": {
+    "SELECT_CATEGORY_LBL": "Indikatorkategorie auswählen",
+    "SELECT_CATEGORY_PLACEHOLDER": "Wählen Sie eine Kategorie",
+    "CLEAR_FILTERS": "Alle Filter löschen",
+
+    "EMISSIONS_DISPLAY": "Treibhausgasemissionen (Tonnen)",
+    "WASTE_DISPLAY": "Abfallwirtschaft (Tonnen)",
+    "WATER_DISPLAY": "Wassermanagement (m³)",
+    "ENERGY_DISPLAY": "Energiemanagement (mwh)",
+
+    "EMISSIONS_LBL": "Treibhausgasemissionen (Tonnen)",
+    "WASTE_LBL": "Abfallwirtschaft (Tonnen)",
+    "WATER_LBL": "Wassermanagement (m³)",
+    "ENERGY_LBL": "Energiemanagement (mwh)",
+
+    "COMPANY_NAME": "Unternehmensname",
+    "YEAR": "Jahr",
+    "SECTOR": "Sektor",
+    "FILTER_COMPANY_PLACEHOLDER": "Nach Unternehmen filtern",
+    "FILTER_YEAR_PLACEHOLDER": "Nach Jahr filtern",
+    "FILTER_SECTOR_PLACEHOLDER": "Nach Sektor filtern"
+  },
+  "SECTOR_DASH": {
+    "TITLE": "Sektoranalyse",
+    
+    "SELECT_SECTOR_LBL": "Sektor auswählen",
+    "SELECT_SECTOR_PLACEHOLDER": "Wählen Sie einen Sektor",
+    "ALL_SECTORS": "Alle Sektoren",
+    
+    "SELECT_FIRM_LBL": "Firma auswählen",
+    "SELECT_FIRMS_PLACEHOLDER": "Firmen auswählen",
+    
+    "SELECT_INDICATOR_CAT_LBL": "Indikatorkategorie auswählen",
+    "SELECT_INDICATOR_CAT_PLACEHOLDER": "Wählen Sie eine Indikatorkategorie",
+    
+    "SELECT_INDICATOR_LBL": "Indikator auswählen",
+    "SELECT_INDICATOR_PLACEHOLDER": "Wählen Sie einen Indikator",
+    
+    "NO_SELECTION_MSG": "Bitte wählen Sie ein Unternehmen und einen Indikator aus, um die Grafik anzuzeigen."
+  },
+  "FIRM_DETAILS": {
+    "REPORTS_TITLE": "PDF-Berichte",
+    "VIEW_MORE_BUTTON": "Mehr anzeigen",
+    "NO_REPORTS_AVAILABLE": "Ups, für diese Firma sind derzeit keine PDF-Berichte verfügbar. Schauen Sie später wieder vorbei!",
+    "NO_DESCRIPTION": "Keine Beschreibung verfügbar."
+  },
+  "REPOSITORY": {
+    "TITLE": "Unternehmensberichte",
+    "LOADING_MESSAGE": "Berichte werden geladen...",
+    "SEARCH_PLACEHOLDER": "Suche Unternehmen...",
+    "PREVIOUS": "Zurück",
+    "NEXT": "Weiter",
+    "PAGE": "Seite",
+    "OF": "von"
+  },
+  "IMPRESSUM": {
+    "MAIN_TITLE": "Nachhaltigkeitsmonitor",
+    "INTRO_PARA": "Der Nachhaltigkeitsmonitor verfolgt das Ziel, die Transparenz in der Nachhaltigkeitsberichterstattung zu erhöhen. Unser Projekt bietet ein öffentliches Repository für Nachhaltigkeitsberichte von Unternehmen und interaktive Dashboards mit Indikatoren, die aus diesen Dokumenten extrahiert werden und die Umwelt-, Sozial- und Governance (ESG)-Leistung von Unternehmen über mehrere Firmen und Jahre messen. Wir verwenden eine breite Palette modernster Methoden, um ESG-bezogene Indikatoren in Unternehmensberichten zu erkennen, zu extrahieren und zu analysieren und sie interessierten Stakeholdern zur Verfügung zu stellen.",
+    
+    "LEGAL_NOTICE_TITLE": "Rechtliche Hinweise",
+    "LEGAL_PARA_1": "Diese Website wird vom akademischen Projekt Nachhaltigkeitsmonitor bereitgestellt, das an der Fakultät für Informatik und Ingenieurwesen der Frankfurt University of Applied Sciences, Nibelungenplatz 1 - 60318 Frankfurt am Main, gehostet wird.",
+    "LEGAL_PARA_2": "Die Frankfurt University of Applied Sciences ist eine rechtsfähige Körperschaft des öffentlichen Rechts gemäß § 1 Abs. 1 des Hessischen Hochschulgesetzes in der Fassung vom 14. September 2009, zuletzt geändert durch Artikel 1 des Gesetzes vom 30. November 2015 (DVBl. S. 510). Die Frankfurt University of Applied Sciences wird durch ihre Präsidentin Prof. Dr. Kai-Oliver Schocke gesetzlich vertreten.",
+    
+    "CONTACT_TITLE": "Kontaktinformationen",
+    "CONTACT_PROJECT_NAME": "Projekt Nachhaltigkeitsmonitor",
+    "CONTACT_UNIVERSITY": "Frankfurt University of Applied Sciences",
+    "CONTACT_ADDRESS_1": "Nibelungenplatz 1",
+    "CONTACT_ADDRESS_2": "60318 Frankfurt am Main",
+    
+    "DISCLAIMER_TITLE": "Haftungsausschluss",
+    "WEBSITE_CONTENT_TITLE": "Website-Inhalt",
+    "CONTENT_PARA_1": "Der Nachhaltigkeitsmonitor bemüht sich sicherzustellen, dass die auf dieser Website bereitgestellten Informationen korrekt und aktuell sind. Das Projekt haftet nur im gesetzlich zulässigen Umfang für eigene Inhalte. Es übernimmt keine Gewähr dafür, dass die auf dieser Website enthaltenen Informationen und Daten aktuell, richtig oder vollständig sind.",
+    "CONTENT_PARA_2": "Der Nachhaltigkeitsmonitor haftet nicht für materielle oder immaterielle Schäden, die direkt oder indirekt durch die Nutzung oder Nichtnutzung der bereitgestellten Informationen oder durch die Verwendung fehlerhafter oder unvollständiger Informationen entstehen. Teile der Website oder das gesamte Angebot können ohne vorherige Ankündigung geändert, ergänzt, gelöscht oder vorübergehend oder endgültig eingestellt werden.",
+    
+    "LINKS_TITLE": "Verweise und Links",
+    "LINKS_PARA_1": "Unsere Website kann Links zu externen Inhalten enthalten. Der Nachhaltigkeitsmonitor hat keinen Einfluss auf oder Verantwortung für diese Inhalte. Die Verantwortung für Inhalte Dritter liegt vollständig beim jeweiligen Drittanbieter.",
+    
+    "COPYRIGHT_TITLE": "Urheber- und Markenrecht",
+    "COPYRIGHT_PARA_1": "Der Nachhaltigkeitsmonitor bemüht sich, die Urheberrechte der auf der gesamten Website verwendeten Inhalte zu beachten. Wir verwenden hauptsächlich Grafiken, Audiodateien, Dokumente, Videosequenzen und Texte, die von unserem Projekt erstellt wurden, oder greifen auf lizenzfreie Inhalte zurück. Alle auf der Website genannten und möglicherweise durch Dritte geschützten Marken- und Warenzeichen unterliegen uneingeschränkt den Bestimmungen des jeweils gültigen Markenrechts und den Besitzrechten der jeweiligen eingetragenen Eigentümer.",
+    "COPYRIGHT_PARA_2": "Das Urheberrecht für jegliches vom Nachhaltigkeitsmonitor oder verbundenen Partnern erstelltes Material bleibt vorbehalten. Eine Vervielfältigung oder Verwendung von Objekten wie Grafiken, Audiodateien, Dokumenten, Videosequenzen und Texten in anderen elektronischen oder gedruckten Publikationen ist ohne Zustimmung des Nachhaltigkeitsmonitors nicht gestattet.",
+    
+    "DATA_PROTECTION_TITLE": "Datenschutz",
+    "DATA_PROTECTION_PARA_1": "Die Eingabe persönlicher oder geschäftlicher Daten (E-Mail-Adressen, Namen, Adressen) zur Kontaktaufnahme mit dem Projektteam über das verfügbare Kontaktformular erfolgt freiwillig. In diesem Fall sind die zur Kontaktaufnahme verwendeten Daten nur für das Projektteam sichtbar und werden nicht an Dritte weitergegeben.",
+    
+    "LEGAL_VALIDITY_TITLE": "Rechtsgültigkeit",
+    "LEGAL_VALIDITY_PARA_1": "Dieser Haftungsausschluss ist als Teil der Website des Nachhaltigkeitsmonitors zu betrachten. Sofern Abschnitte oder einzelne Bestimmungen dieser Erklärung nicht legal, aktuell oder korrekt sind, bleiben Inhalt oder Gültigkeit der übrigen Teile unberührt."
+  },
+  "PAGINATOR": {
+    "ITEMS_PER_PAGE": "Elemente pro Seite:",
+    "NEXT_PAGE": "Nächste Seite",
+    "PREVIOUS_PAGE": "Vorherige Seite",
+    "FIRST_PAGE": "Erste Seite",
+    "LAST_PAGE": "Letzte Seite",
+    "RANGE_LABEL": "{{start}} - {{end}} von {{length}}",
+    "RANGE_LABEL_DEFAULT": "0 von {{length}}"
+  },
+  "FAQ": {
+    "MAIN_TITLE": "Häufig gestellte Fragen",
+    
+    "Q1_TITLE": "Warum sind ESG-Aspekte für Unternehmen wichtig?",
+    "Q1_ANSWER": "ESG-Aspekte (Umwelt, Soziales und Unternehmensführung) sind für Verbraucher und Investoren immer wichtiger geworden. Unternehmen müssen nicht nur an Stakeholder denken, die ihre finanzielle Leistung schätzen, sondern auch an diejenigen, die ihren positiven und negativen Beitrag zur Nachhaltigkeit verstehen wollen. Auch politische Entscheidungsträger weltweit reagieren und fordern von Unternehmen die Offenlegung von Informationen über ihre ESG-Leistung. Infolgedessen wurde das Verständnis und die Verbesserung ihres ESG-Fußabdrucks für viele Unternehmen zur Priorität. Der Aufbau eines nachhaltigen Geschäfts hilft Unternehmen, langfristigen Wert für ihre Stakeholder zu schaffen.",
+    
+    "Q2_TITLE": "Wie beeinflussen Umwelt, Soziales und Unternehmensführung das Risikomanagement?",
+    "Q2_ANSWER": "Ein solider Risikomanagementplan ist strukturiert und muss relevante Prozesse und Risikoquellen abdecken, die sowohl intern als auch extern der Organisation sind. Viele wirtschaftliche, ökologische, geopolitische, technologische und soziale Kräfte schaffen Risiken, die die Leistung eines Unternehmens beeinträchtigen können. Die proaktive Identifizierung und Steuerung dieser Risiken ist entscheidend für den langfristigen Erfolg eines Unternehmens.",
+    
+    "Q3_TITLE": "Was sind PRIs?",
+    "Q3_ANSWER": "Die Prinzipien der Vereinten Nationen für verantwortungsvolles Investment (PRI) sind ein internationales Netzwerk von Finanzinstitutionen, das die Integration von Umwelt-, Sozial- und Unternehmensführungsaspekten (ESG) in Anlageentscheidungen fördert. Das PRI-Reporting ist das größte globale Projekt für verantwortungsvolle Anlagen. Unterzeichner müssen jährlich über ihre verantwortungsvollen Anlageaktivitäten berichten und sechs Prinzipien befolgen, um ein nachhaltigeres globales Finanzsystem zu fördern.",
+    
+    "Q4_TITLE": "Warum werden Scope 1, 2 und 3 Emissionen gemessen?",
+    "Q4_ANSWER": "Mit der Messung und Berichterstattung von Emissionen auf verschiedenen Ebenen sind mehrere Vorteile verbunden. Unternehmen können diese Informationen nutzen, um mit Stakeholdern zu kommunizieren und Möglichkeiten zur Steigerung der Ressourceneffizienz in ihren Prozessen und ihrer Lieferkette zu identifizieren. Durch die Analyse ihres Emissions-Fußabdrucks und das Verständnis ihrer Haupttreiber können Unternehmen auch Innovationen fördern, wie die Entwicklung neuer Produkte, Dienstleistungen oder Geschäftsmodelle. Für viele Unternehmen stellen Scope 3-Emissionen die signifikanteste Auswirkung dar. Sie sind jedoch viel schwieriger zu messen, da sie Informationen über Emissionen entlang der gesamten Wertschöpfungskette erfordern."
+  }
+ 
+}

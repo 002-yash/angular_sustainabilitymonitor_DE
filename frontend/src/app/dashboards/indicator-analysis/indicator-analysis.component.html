@@ -4,22 +4,23 @@
   <div *ngIf="!loading" class="controls d-md-none">
     <!-- <label for="indicatorCategoryDropdown">Select Indicator Category:</label> -->
     <mat-form-field appearance="outline" [ngClass]="'categoryDropdown'">
+      <mat-label>{{ 'INDICATOR_TABLE.SELECT_CATEGORY' | translate }}</mat-label>
       <mat-select
         [(value)]="selectedIndicatorCategory"
         (selectionChange)="onIndicatorCategoryChange($event.value)"
-        placeholder="Select a Category"
+        placeholder="{{ 'INDICATOR_TABLE.SELECT_CATEGORY_PLACEHOLDER' | translate }}"
         [disableOptionCentering]="true"
       >
-        <mat-option [value]="'emissions'">Greenhouse Gas Emissions (tonnes)</mat-option>
-        <mat-option [value]="'waste'">Waste Management (tonnes)</mat-option>
-        <mat-option [value]="'water'">Water Management (m³)</mat-option>
-        <mat-option [value]="'energy'">Energy Management (mwh)</mat-option>
+        <mat-option [value]="'emissions'">{{ 'INDICATOR_TABLE.EMISSIONS_LBL' | translate }}</mat-option>
+        <mat-option [value]="'waste'">{{ 'INDICATOR_TABLE.WASTE_LBL' | translate }}</mat-option>
+        <mat-option [value]="'water'">{{ 'INDICATOR_TABLE.WATER_LBL' | translate }}</mat-option>
+        <mat-option [value]="'energy'">{{ 'INDICATOR_TABLE.ENERGY_LBL' | translate }}</mat-option>
       </mat-select>
     </mat-form-field>
   </div>
   <div class="d-none d-md-block">
   <div class="controls">
-    <span class="category-label">Select Indicator Category:</span>
+    <span class="category-label">{{ 'INDICATOR_TABLE.SELECT_CATEGORY_LBL' | translate }}:</span>
     <div class="button-group">
       <button
         type="button"
@@ -27,7 +28,7 @@
         [class.active]="selectedIndicatorCategory === 'emissions'"
         (click)="onIndicatorCategoryChange('emissions')"
       >
-        Greenhouse Gas Emissions (tonnes)
+        {{ 'INDICATOR_TABLE.EMISSIONS_LBL' | translate }}
       </button>
       <button
         type="button"
@@ -35,7 +36,7 @@
         [class.active]="selectedIndicatorCategory === 'waste'"
         (click)="onIndicatorCategoryChange('waste')"
       >
-        Waste Management (tonnes)
+        {{ 'INDICATOR_TABLE.WASTE_LBL' | translate }}
       </button>
       <button
         type="button"
@@ -43,7 +44,7 @@
         [class.active]="selectedIndicatorCategory === 'water'"
         (click)="onIndicatorCategoryChange('water')"
       >
-        Water Management (m³)
+        {{ 'INDICATOR_TABLE.WATER_LBL' | translate }}
       </button>
       <button
         type="button"
@@ -51,14 +52,14 @@
         [class.active]="selectedIndicatorCategory === 'energy'"
         (click)="onIndicatorCategoryChange('energy')"
       >
-        Energy Management (mwh)
+        {{ 'INDICATOR_TABLE.ENERGY_LBL' | translate }}
       </button>
     </div>
   </div>
   </div>
 
   <div class="d-flex justify-content-end mb-3">
-  <button mat-raised-button color="warn" (click)="clearAllFilters()">Clear All Filters</button>
+  <button mat-raised-button color="warn" (click)="clearAllFilters()">{{ 'INDICATOR_TABLE.CLEAR_FILTERS' | translate }}</button>
 </div>
 
   <div *ngIf="!loading" class="table-container">
@@ -66,12 +67,12 @@
       <!-- Company Name Column with Filter -->
       <ng-container matColumnDef="company" sticky>
         <th mat-header-cell *matHeaderCellDef>
-          Company Name
+          {{ 'INDICATOR_TABLE.COMPANY_NAME' | translate }}
           <mat-select
             [(ngModel)]="selectedCompanies"
             (selectionChange)="updateTableForCompany()"
             multiple
-            placeholder="Filter by company"
+            placeholder="{{ 'INDICATOR_TABLE.FILTER_COMPANY_PLACEHOLDER' | translate }}"
             [disableOptionCentering]="true"
           >
             <mat-option *ngFor="let companyName of allCompanies" [value]="companyName">
@@ -83,12 +84,12 @@
       </ng-container>
       <ng-container matColumnDef="year">
         <th mat-header-cell *matHeaderCellDef>
-          Year
+          {{ 'INDICATOR_TABLE.YEAR' | translate }}
         <mat-select
           [(ngModel)]="selectedYears"
           (selectionChange)="updateTable()"
           multiple
-          placeholder="Filter by year"
+          placeholder="{{ 'INDICATOR_TABLE.FILTER_YEAR_PLACEHOLDER' | translate }}"
           [disableOptionCentering]="true"
         >
           <mat-option *ngFor="let year of allYears" [value]="year">
@@ -100,12 +101,12 @@
       </ng-container>
       <ng-container matColumnDef="sector">
         <th mat-header-cell *matHeaderCellDef>
-          Sector
+          {{ 'INDICATOR_TABLE.SECTOR' | translate }}
           <mat-select
             [(ngModel)]="selectedSector"
             (selectionChange)="onSectorChange()"
             multiple
-            placeholder="Filter by sector"
+            placeholder="{{ 'INDICATOR_TABLE.FILTER_SECTOR_PLACEHOLDER' | translate }}"
             [disableOptionCentering]="true"
           >
             <mat-option *ngFor="let sector of sectors" [value]="sector">
@@ -120,7 +121,7 @@
         <th mat-header-cell *matHeaderCellDef>
           {{ selectedCategoryDisplayName }}
           <div [ngClass]="['sub-header', 'indicator-grid-' + indicatorGrid]">
-            <span *ngFor="let indicator of availableIndicators">{{ indicator.label }}</span>
+            <span *ngFor="let indicator of availableIndicators">{{ indicator.label | translate }}</span>
           </div>
         </th>
         <td mat-cell *matCellDef="let element" [ngClass]="['indicator', 'indicator-grid-' + indicatorGrid]">

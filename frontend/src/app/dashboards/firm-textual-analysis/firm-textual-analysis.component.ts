@@ -2,6 +2,8 @@ import { Component, OnInit } from '@angular/core';
 import axios from 'axios';
 import { Chart, registerables } from 'chart.js';
 import {environment} from "../../../environments/environment";
+import { TranslateService } from '@ngx-translate/core'; 
+
 
 @Component({
   selector: 'app-firm-textual-analysis',
@@ -18,7 +20,7 @@ export class FirmTextualAnalysisComponent implements OnInit {
   sentimentAndBertDataAvailable: boolean = false;
   bigramAndWordcloudDataAvailable: boolean = false;
 
-  constructor() {
+  constructor(private translate: TranslateService) {
     Chart.register(...registerables);
   }
 
@@ -86,13 +88,17 @@ export class FirmTextualAnalysisComponent implements OnInit {
         return;
       }
 
+      const bigramFrequencyLabel = this.translate.instant('CHART.BIGRAM_FREQUENCY');
+      const bigramsAxisTitle = this.translate.instant('CHART.BIGRAMS_AXIS');
+      const frequencyAxisTitle = this.translate.instant('CHART.FREQUENCY_AXIS');
+
       new Chart(bigramCtx, {
         type: 'bar',
         data: {
           labels: sortedBigrams.map(([key]) => key),
           datasets: [
             {
-              label: 'Bigram Frequency',
+              label: bigramFrequencyLabel,
               data: sortedBigrams.map(([, value]) => value),
               backgroundColor: '#2ECC71'
             }
@@ -109,13 +115,13 @@ export class FirmTextualAnalysisComponent implements OnInit {
             x: {
               title: {
                 display: true,
-                text: 'Bigrams'
+                text: bigramsAxisTitle
               }
             },
             y: {
               title: {
                 display: true,
-                text: 'Frequency'
+                text: frequencyAxisTitle
               }
             }
           }

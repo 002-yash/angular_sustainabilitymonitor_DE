@@ -1,11 +1,11 @@
 <div class="container container-folders">
     <div class="card card-folders">
         <div class="card-header">
-            <h6 class="card-title m-0">Company Reports</h6>
+            <h6 class="card-title m-0">{{ 'REPOSITORY.TITLE' | translate }}</h6>
         </div>
 
         <ng-container *ngIf="isLoading; else foldersContent">
-            <p class="loading-text">Loading reports...</p>
+            <p class="loading-text">{{ 'REPOSITORY.LOADING_MESSAGE' | translate }}</p>
         </ng-container>
 
         <ng-template #foldersContent>
@@ -15,7 +15,7 @@
                         type="text"
                         [(ngModel)]="searchQuery"
                         (input)="filterCompanies()"
-                        placeholder="Search companies..."
+                        placeholder="{{ 'REPOSITORY.SEARCH_PLACEHOLDER' | translate }}"
                         class="filter-input"
                 />
             </div>
@@ -48,15 +48,15 @@
                         [disabled]="currentPage === 1"
                         (click)="goToPage(currentPage - 1)"
                 >
-                    &lt; Previous
+                    &lt; {{ 'REPOSITORY.PREVIOUS' | translate }}
                 </button>
-                <span>Page {{ currentPage }} of {{ totalPages }}</span>
+                <span>{{ 'REPOSITORY.PAGE' | translate }} {{ currentPage }} {{ 'REPOSITORY.OF' | translate }} {{ totalPages }}</span>
                 <button
                         class="pagination-button"
                         [disabled]="currentPage === totalPages"
                         (click)="goToPage(currentPage + 1)"
                 >
-                    Next &gt;
+                    {{ 'REPOSITORY.NEXT' | translate }} &gt;
                 </button>
             </div>
         </ng-template>

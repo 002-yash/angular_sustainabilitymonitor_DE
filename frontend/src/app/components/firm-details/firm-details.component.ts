@@ -3,6 +3,8 @@ import { ActivatedRoute } from '@angular/router';
 import { environment } from 'src/environments/environment';
 import { DataService } from '../../data.service';
 import { HttpClient } from "@angular/common/http";
+import { TranslateService } from '@ngx-translate/core';
+
 
 @Component({
   selector: 'app-firm-details',
@@ -26,7 +28,8 @@ export class FirmDetailsComponent implements OnInit {
     private activeRoute: ActivatedRoute,
     private _service: DataService,
     private http: HttpClient,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private translate: TranslateService
   ) { }
 
   ngOnInit(): void {
@@ -44,7 +47,7 @@ export class FirmDetailsComponent implements OnInit {
         if (response && response.length > 0) {
           const company = response[0];
           this.firmDetails.company_name = company.company_name;
-          this.firmDetails.company_description = company.company_description || 'No description available.';
+          this.firmDetails.company_description = company.company_description || this.translate.instant('FIRM_DETAILS.NO_DESCRIPTION');
           this.firmDetails.company_url = company.company_url || '#';
           this.firmDetails.logo_link = company.logo_link || '/assets/img/default.jpeg';
           this.firmDetails.reports = company.data_link ? company.data_link.split(',') : [];

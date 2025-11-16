@@ -4,7 +4,7 @@
     <input 
          id="company"
          type="text"
-         placeholder="Search companies..."
+         placeholder="{{ 'INDICATOR_DASH.SEARCH_PLACEHOLDER' | translate }}"
          [formControl]="companyControl"
          [matAutocomplete]="auto"
          class="filter-input">
@@ -17,15 +17,14 @@
 
   <!-- Overview Section -->
   <div *ngIf="selectedCompany" class="overview-container">
-    <h2>Overview for {{ selectedCompany }}</h2>
+    <h2>{{ 'INDICATOR_DASH.OVERVIEW_FOR' | translate }} {{ selectedCompany }}</h2>
     <div class="overview-content">
       <div class="radial-progress" [style.background]="getConicGradient()">
         <span class="progress-text">{{ reportedIndicators }} / {{ totalIndicators }}</span>
       </div>
       <div class="overview-details">
         <p>
-          <strong>{{ reportedIndicators }}</strong> out of <strong>{{ totalIndicators }}</strong> indicators are
-          reported.
+          <strong>{{ reportedIndicators }}</strong> {{ 'INDICATOR_DASH.OUT_OF' | translate }} <strong>{{ totalIndicators }}</strong> {{ 'INDICATOR_DASH.ARE_REPORTED' | translate }}.
         </p>
       </div>
     </div>
@@ -34,7 +33,7 @@
   <div *ngIf="selectedCompany && categoryList.length > 0; else noSelection">
     <div class="grid-container">
       <div class="tile" *ngFor="let category of categoryList">
-        <h2>{{ category.label }}</h2>
+        <h2>{{ category.label | translate }}</h2>
         <canvas
           *ngIf="chartData[category.name].datasets.length > 0"
           baseChart
@@ -43,13 +42,13 @@
           [options]="chartOptions[category.name]"
         >
         </canvas>
-        <p *ngIf="chartData[category.name].datasets.length === 0">No data available for this category.</p>
+        <p *ngIf="chartData[category.name].datasets.length === 0">{{ 'INDICATOR_DASH.NO_DATA' | translate }}</p>
       </div>
     </div>
   </div>
 
   <!-- No Selection -->
   <ng-template #noSelection>
-    <p>Please select a company to display the graphs.</p>
+    <p>{{ 'INDICATOR_DASH.PLEASE_SELECT' | translate }}</p>
   </ng-template>
 </div>
