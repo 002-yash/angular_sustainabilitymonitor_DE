@@ -285,6 +285,16 @@
     
     "Q4_TITLE": "Warum werden Scope 1, 2 und 3 Emissionen gemessen?",
     "Q4_ANSWER": "Mit der Messung und Berichterstattung von Emissionen auf verschiedenen Ebenen sind mehrere Vorteile verbunden. Unternehmen können diese Informationen nutzen, um mit Stakeholdern zu kommunizieren und Möglichkeiten zur Steigerung der Ressourceneffizienz in ihren Prozessen und ihrer Lieferkette zu identifizieren. Durch die Analyse ihres Emissions-Fußabdrucks und das Verständnis ihrer Haupttreiber können Unternehmen auch Innovationen fördern, wie die Entwicklung neuer Produkte, Dienstleistungen oder Geschäftsmodelle. Für viele Unternehmen stellen Scope 3-Emissionen die signifikanteste Auswirkung dar. Sie sind jedoch viel schwieriger zu messen, da sie Informationen über Emissionen entlang der gesamten Wertschöpfungskette erfordern."
-  }
+  },
+  
+    "ChatBOT": {
+        "GREETING_MSG": "Hallo! 👋 Ich bin hier, um Ihnen zu helfen, die perfekten ESG-Daten für Ihre Analyse zu finden.",
+        "ASSISTANT_MSG": "Willkommen! Ich bin Ihr virtueller ESG-Assistent. Wie kann ich Ihnen helfen?",
+        "LANG_PROMPT": "Bitte wählen Sie Ihre bevorzugte Sprache, um das Gespräch zu beginnen.",
+        "SELECT_LANG_CONFIRM": "Sie haben erfolgreich {{language}} ausgewählt. Sie können jetzt Fragen zu ESG-Daten stellen.",
+        "FALLBACK_LANG_SELECT": "Bitte wählen Sie eine Sprache aus der Liste, bevor Sie eine Frage stellen.",
+        "FALLBACK_API_ERROR": "Entschuldigung, beim Abrufen der Antwort ist ein Fehler aufgetreten."
+    }
+
  
 }

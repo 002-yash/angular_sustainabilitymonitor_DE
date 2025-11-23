@@ -263,5 +263,13 @@
     "Q3_ANSWER": "Les Principes des Nations Unies pour l'Investissement Responsable (PRI) sont un réseau international d'institutions financières qui promeut l'intégration des aspects environnementaux, sociaux et de gouvernance (ESG) dans les décisions d'investissement. Le reporting PRI est le plus grand projet mondial sur l'investissement responsable. Les signataires doivent faire rapport annuellement sur leurs activités d'investissement responsable et suivre six principes pour promouvoir un système financier mondial plus durable.",
     "Q4_TITLE": "Pourquoi mesurer les émissions de portée 1, 2 et 3 ?",
     "Q4_ANSWER": "Il existe plusieurs avantages associés à la mesure et à la déclaration des émissions à différents niveaux. Les entreprises peuvent utiliser ces informations pour communiquer avec les parties prenantes et identifier des opportunités d'augmenter l'efficacité des ressources dans leurs processus et leur chaîne d'approvisionnement. En analysant leur empreinte carbone et en comprenant leurs principaux moteurs, les entreprises peuvent également favoriser l'innovation, telle que le développement de nouveaux produits, services ou modèles commerciaux. Pour de nombreuses entreprises, les émissions de portée 3 représentent l'impact le plus important. Elles sont cependant beaucoup plus difficiles à mesurer, car elles nécessitent des informations sur les émissions tout au long de la chaîne de valeur."
+  },
+  "ChatBOT": {
+    "GREETING_MSG": "Bonjour ! 👋 Je suis là pour vous aider à trouver les données ESG parfaites pour votre analyse.",
+    "ASSISTANT_MSG": "Bienvenue ! Je suis votre Assistant Virtuel ESG. Comment puis-je vous aider ?",
+    "LANG_PROMPT": "Veuillez sélectionner votre langue préférée pour commencer la conversation.",
+    "SELECT_LANG_CONFIRM": "Vous avez sélectionné {{language}} avec succès. Vous pouvez maintenant poser des questions sur les données ESG.",
+    "FALLBACK_LANG_SELECT": "Veuillez sélectionner une langue dans la liste avant de poser une question.",
+    "FALLBACK_API_ERROR": "Désolé, une erreur s'est produite lors de la récupération de la réponse."
   }
 }

@@ -281,5 +281,13 @@
     
     "Q4_TITLE": "Why measure Scope 1, 2, and 3 emissions?",
     "Q4_ANSWER": "There are several benefits associated with measuring and reporting emissions at different levels. Firms can use this information to communicate with stakeholders and identify opportunities to increase resource efficiency in their processes and supply chain. By analyzing their emissions footprint and understanding their main drivers, firms can also foster innovation, such as the development of new products, services, or business models. For many firms, Scope 3 emissions represent the most significant impact. They are, however, much more challenging to measure, as they require information about emissions along the entire value chain."
-  }
+  },
+  "ChatBOT":{
+    "GREETING_MSG": "Hi there! 👋 I'm here to help you find the perfect ESG data for your analysis.",
+    "ASSISTANT_MSG": "Welcome! I am your ESG Virtual Assistant. How can I help?",
+    "LANG_PROMPT": "Please select your preferred language to start the conversation.",
+    "SELECT_LANG_CONFIRM": "You have successfully selected {{language}}. You can now ask questions about ESG data.",
+    "FALLBACK_LANG_SELECT": "Please select a language from the list before asking a question.",
+    "FALLBACK_API_ERROR": "Sorry, there was an error fetching the answer."
+}
 }

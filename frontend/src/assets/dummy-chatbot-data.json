@@ -1,0 +1,22 @@
+[
+  {
+    "question": "CO2 reduction in 2023",
+    "answer": "Dummy Response: 'EcoCorp Ltd.' achieved the highest CO2 reduction (25%) in 2023.",
+    "keywords": ["co2", "reduction", "2023", "carbon", "emissions"]
+  },
+  {
+    "question": "Data source for metrics",
+    "answer": "Dummy Response: This data is available on Page 15 of the 'Global Sustainability Report 2024'.",
+    "keywords": ["data", "source", "metrics", "report", "where"]
+  },
+  {
+    "question": "Top performing company",
+    "answer": "Dummy Response: The top performing company in terms of water usage efficiency is 'AquaSolutions Inc.'.",
+    "keywords": ["top", "company", "performance", "best"]
+  },
+  {
+    "question": "Social indicator",
+    "answer": "Dummy Response: 'HealthFirst Co.' has the highest social rating due to its robust employee welfare programs.",
+    "keywords": ["social", "employees", "welfare", "rating"]
+  }
+]

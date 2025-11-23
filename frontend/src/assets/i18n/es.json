@@ -263,5 +263,13 @@
     "Q3_ANSWER": "Los Principios para la Inversión Responsable de las Naciones Unidas (PRI) son una red internacional de instituciones financieras que promueve la integración de los aspectos ambientales, sociales y de gobernanza (ESG) en las decisiones de inversión. El informe PRI es el proyecto global más grande sobre inversión responsable. Los signatarios deben informar anualmente sobre sus actividades de inversión responsable y seguir seis principios para promover un sistema financiero global más sostenible.",
     "Q4_TITLE": "¿Por qué medir las emisiones de Alcance 1, 2 y 3?",
     "Q4_ANSWER": "Existen varios beneficios asociados con la medición y la presentación de informes sobre las emisiones a diferentes niveles. Las empresas pueden utilizar esta información para comunicarse con las partes interesadas e identificar oportunidades para aumentar la eficiencia de los recursos en sus procesos y cadena de suministro. Al analizar su huella de emisiones y comprender sus principales impulsores, las empresas también pueden fomentar la innovación, como el desarrollo de nuevos productos, servicios o modelos de negocio. Para muchas empresas, las emisiones de Alcance 3 representan el impacto más significativo. Sin embargo, son mucho más difíciles de medir, ya que requieren información sobre las emisiones a lo largo de toda la cadena de valor."
+  },
+  "ChatBOT": {
+    "GREETING_MSG": "¡Hola! 👋 Estoy aquí para ayudarte a encontrar los datos ESG perfectos para tu análisis.",
+    "ASSISTANT_MSG": "¡Bienvenido! Soy tu Asistente Virtual ESG. ¿En qué puedo ayudarte?",
+    "LANG_PROMPT": "Por favor, selecciona tu idioma preferido para comenzar la conversación.",
+    "SELECT_LANG_CONFIRM": "Has seleccionado {{language}} con éxito. Ahora puedes hacer preguntas sobre datos ESG.",
+    "FALLBACK_LANG_SELECT": "Por favor, selecciona un idioma de la lista antes de hacer una pregunta.",
+    "FALLBACK_API_ERROR": "Lo siento, hubo un error al obtener la respuesta."
   }
 }

@@ -1,5 +1,8 @@
 import { Component, ElementRef, HostListener, OnInit, ViewChild } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
+// Step 1: Import the LanguageService. Ensure the path is correct.
+import { LanguageService } from '../../core/language.service'; 
+
 @Component({
   selector: 'app-header',
   templateUrl: './header.component.html',
@@ -10,7 +13,19 @@ export class HeaderComponent implements OnInit {
   sticky: boolean = false;
   elementPosition: any;
 
-  // constructor() { }
+  private readonly LANG_STORAGE_KEY = 'selected_language_code'; 
+  selectedLanguage: string = 'English'; 
+
+  languages: { name: string, code: string }[] = [
+    { name: 'English', code: 'en' },
+    { name: 'Français', code: 'fr' },
+    { name: 'Español', code: 'es' },
+    { name: 'Deutsch', code: 'de' },
+    { name: 'Italiano', code: 'it' }, 
+    { name: 'Nederlands', code: 'nl' },
+    { name: '中文', code: 'zh' },
+    { name: 'العربية', code: 'ar' }
+  ];
 
   ngOnInit(): void {}
 
@@ -38,51 +53,35 @@ export class HeaderComponent implements OnInit {
     }, 200);
   }
 
- private readonly LANG_STORAGE_KEY = 'selected_language_code'; 
-
-  selectedLanguage: string = 'English'; 
-
-  languages: { name: string, code: string }[] = [
-    { name: 'English', code: 'en' },
-    { name: 'Français', code: 'fr' },
-    { name: 'Español', code: 'es' },
-    { name: 'Deutsch', code: 'de' },
-    { name: 'Italiano', code: 'it' }, 
-    { name: 'Nederlands', code: 'nl' },
-    { name: '中文', code: 'zh' },
-    { name: 'العربية', code: 'ar' }
-  ];
-  
- 
-  // selectLanguage(langName: string): void {
-  //   this.selectedLanguage = langName;
-  //   console.log(`Language changed to: ${langName}`);
-  // }
-
-
-
-  constructor(private translate: TranslateService) {
+  // Step 2: Inject LanguageService in the constructor
+  constructor(
+    private translate: TranslateService,
+    private languageService: LanguageService 
+  ) {
     const defaultLangCode = 'en';
     const storedLangCode = localStorage.getItem(this.LANG_STORAGE_KEY);
-     const initialLangCode = storedLangCode || defaultLangCode;
+    const initialLangCode = storedLangCode || defaultLangCode;
 
-   this.translate.setDefaultLang(defaultLangCode);
+    this.translate.setDefaultLang(defaultLangCode);
     this.translate.use(initialLangCode); 
+    
+    // Sync Chatbot language on page load/refresh
+    this.languageService.changeLanguage(initialLangCode); 
+
     const initialLangObj = this.languages.find(l => l.code === initialLangCode);
     this.selectedLanguage = initialLangObj ? initialLangObj.name : 'English';
   }
 
-  
   selectLanguage(langName: string): void {
-   
     const selectedLangObj = this.languages.find(l => l.name === langName);
     const langCode = selectedLangObj ? selectedLangObj.code : 'en';
 
+    // 1. Update the application language (ngx-translate)
     this.translate.use(langCode);
-
-localStorage.setItem(this.LANG_STORAGE_KEY, langCode);
+    localStorage.setItem(this.LANG_STORAGE_KEY, langCode);
     this.selectedLanguage = langName;
-  }
-  
 
+    // 2. Update the Chatbot language via the service
+    this.languageService.changeLanguage(langCode);
+  }
 }

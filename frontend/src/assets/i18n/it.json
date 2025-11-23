@@ -263,5 +263,13 @@
     "Q3_ANSWER": "I Principi per l'Investimento Responsabile delle Nazioni Unite (PRI) sono una rete internazionale di istituzioni finanziarie che promuove l'integrazione degli aspetti ambientali, sociali e di governance (ESG) nelle decisioni di investimento. La rendicontazione PRI è il più grande progetto globale sull'investimento responsabile. I firmatari devono rendicontare annualmente sulle loro attività di investimento responsabile e seguire sei principi per promuovere un sistema finanziario globale più sostenibile.",
     "Q4_TITLE": "Perché misurare le emissioni di Ambito 1, 2 e 3?",
     "Q4_ANSWER": "Ci sono diversi benefici associati alla misurazione e alla rendicontazione delle emissioni a diversi livelli. Le aziende possono utilizzare queste informazioni per comunicare con gli stakeholder e identificare opportunità per aumentare l'efficienza delle risorse nei loro processi e nella catena di approvvigionamento. Analizzando la loro impronta di emissioni e comprendendo i loro driver principali, le aziende possono anche favorire l'innovazione, come lo sviluppo di nuovi prodotti, servizi o modelli di business. Per molte aziende, le emissioni di Ambito 3 rappresentano l'impatto più significativo. Sono, tuttavia, molto più difficili da misurare, poiché richiedono informazioni sulle emissioni lungo l'intera catena del valore."
+  },
+  "ChatBOT": {
+    "GREETING_MSG": "Ciao! 👋 Sono qui per aiutarti a trovare i dati ESG perfetti per la tua analisi.",
+    "ASSISTANT_MSG": "Benvenuto! Sono il tuo Assistente Virtuale ESG. Come posso aiutarti?",
+    "LANG_PROMPT": "Seleziona la tua lingua preferita per iniziare la conversazione.",
+    "SELECT_LANG_CONFIRM": "Hai selezionato correttamente {{language}}. Ora puoi fare domande sui dati ESG.",
+    "FALLBACK_LANG_SELECT": "Seleziona una lingua dall'elenco prima di porre una domanda.",
+    "FALLBACK_API_ERROR": "Spiacente, si è verificato un errore durante il recupero della risposta."
   }
 }

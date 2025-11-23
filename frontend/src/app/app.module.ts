@@ -45,6 +45,9 @@ import { HttpClient } from '@angular/common/http';
 
 import { MatPaginatorIntl } from '@angular/material/paginator';
 import { PaginatorIntlService } from './core/services/paginator-intl.service';
+import { ChatbotWidgetComponent } from './components/chatbot-widget/chatbot-widget.component';
+
+import { MatIconModule } from '@angular/material/icon';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http, './assets/i18n/', '.json'); 
@@ -71,6 +74,7 @@ export function HttpLoaderFactory(http: HttpClient) {
     IndicatorAnalysisComponent,
     DashboardContainerComponent,
     FullscreenSpinnerComponent,
+    ChatbotWidgetComponent,
   ],
   imports: [
     BrowserModule,
@@ -94,6 +98,7 @@ export function HttpLoaderFactory(http: HttpClient) {
     MatAutocompleteModule,
     MatPaginatorModule,
     NgbModule,
+    MatIconModule,
   TranslateModule.forRoot({
   loader: {
     provide: TranslateLoader,

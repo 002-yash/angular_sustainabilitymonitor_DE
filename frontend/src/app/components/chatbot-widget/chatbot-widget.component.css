@@ -1,0 +1,202 @@
+/* 1. Floating Icon Styling (Top Layer) */
+.chatbot-floating-icon {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background-color: #55a840; /* Your website's green color */
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Ensure it's always on top */
+    transition: background-color 0.3s;
+}
+
+.chatbot-floating-icon:hover {
+    background-color: #438734;
+}
+
+/* 2. Chat Window Styling */
+.chatbot-window {
+    position: fixed;
+    bottom: 90px;
+    right: 25px;
+    width: 350px;
+    height: 500px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    z-index: 999; 
+    overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+    background-color: #55a840; /* Green Header */
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.bot-icon {
+    margin-right: 10px;
+}
+.header-title {
+    flex-grow: 1;
+}
+.close-btn {
+    color: white;
+}
+
+/* Messages List */
+.messages-list {
+    flex-grow: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background-color: #f7f7f7; 
+}
+
+/* Message Bubbles */
+.message-bubble {
+    padding: 10px 12px;
+    border-radius: 18px;
+    margin-bottom: 8px;
+    max-width: 85%;
+    display: inline-block;
+    word-wrap: break-word; /* Long words wrap */
+}
+
+/* User Messages */
+.user-message {
+    text-align: right;
+}
+.user-message .message-bubble {
+    background-color: #b0e5a3; /* Light Green */
+    color: #333;
+    border-radius: 18px 18px 0 18px;
+}
+
+/* Bot Messages */
+.bot-message {
+    text-align: left;
+}
+.bot-message .message-bubble {
+    background-color: #ffffff; /* White Bubble */
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 18px 18px 18px 0;
+}
+
+/* Input Area */
+.input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    background-color: white;
+}
+.input-area input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+    font-size: 0.95em;
+    margin-right: 8px;
+}
+.send-btn {
+    color: #55a840; /* Green icon color */
+}
+
+/* 1. Floating Icon Styling (Existing) */
+.chatbot-floating-icon {
+    /* ... (Existing styling) ... */
+    z-index: 1000;
+}
+
+/* 1. Floating Icon Styling (Existing code) */
+.chatbot-floating-icon {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    /* ... rest of the styling ... */
+    z-index: 1000;
+}
+
+/* 2. NEW FLOATING WELCOME POPUP STYLING */
+.floating-welcome-message {
+    position: fixed;
+    /* Position it just above the floating icon and slightly to the left */
+    bottom: 90px; /* Adjust this to be above the icon */
+    right: 30px; 
+    max-width: 250px; /* Width limit for the bubble */
+    background-color: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 998; /* Below the chat window, above the icon */
+    font-size: 0.9em;
+    line-height: 1.4;
+    /* Animation for smooth appearance (Optional but recommended) */
+    animation: fadeIn 0.5s ease-out; 
+}
+
+/* Optional: Add a small triangle 'tail' to the bubble (Requires more complex CSS/pseudo-elements) */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* You might want to remove the redundant styling from the component's existing message-bubble class */
+.message-bubble-float {
+    /* Ensure only necessary text styling is here */
+    color: #333;
+}
+
+/* ... (rest of the existing CSS) ... */
+
+/* 3. NEW: The Triangle Tail using :after Pseudo-element */
+.floating-welcome-message:after {
+    content: ''; /* Required for :after */
+    position: absolute;
+    /* Position the tail at the bottom-right corner */
+    bottom: -8px; 
+    right: 15px; 
+    width: 0;
+    height: 0;
+    /* Create a triangle using borders */
+    border-left: 10px solid transparent; 
+    border-right: 10px solid transparent; 
+    border-top: 10px solid white; /* Color of the tail (must match background-color) */
+    
+    /* Optional: Add a shadow effect to the tail */
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05); 
+    z-index: 1000;
+}
+
+/* NEW: Styling for the dropdown container inside the message bubble */
+.language-selector-container {
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top: 1px dashed #ccc;
+}
+
+.language-select-field {
+    width: 100%;
+    /* Override Angular Material's default margin/padding if needed */
+    font-size: 0.9em;
+}
+
+/* Ensure Angular Material elements fit well */
+.language-select-field .mat-form-field-wrapper {
+    padding-bottom: 0 !important;
+}

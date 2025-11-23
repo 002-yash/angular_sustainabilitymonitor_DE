@@ -1,0 +1,56 @@
+<div class="floating-welcome-message" 
+     *ngIf="showFloatingWelcome && !isChatOpen" 
+     aria-live="polite">
+    <div class="message-bubble-float">
+        {{ getWelcomeMessage() }}
+    </div>
+</div>
+<div class="chatbot-floating-icon" (click)="toggleChat()">
+ <fa-icon [icon]="faCommentDots" size="lg"></fa-icon>
+</div>
+
+<div class="chatbot-window" *ngIf="isChatOpen">
+
+<div class="chat-header">
+ <fa-icon [icon]="faRobot" class="bot-icon"></fa-icon>
+ <span class="header-title">ESG Monitor Chatbot</span>
+ <button mat-icon-button (click)="toggleChat()" class="close-btn">
+ <mat-icon>close</mat-icon> 
+ </button>
+</div>
+
+<div class="messages-list" #chatContainer>
+ <div *ngFor="let message of messages" [ngClass]="{'bot-message': message.isBot, 'user-message': !message.isBot}">
+ <div class="message-bubble">
+  {{ message.text }}
+
+        <div *ngIf="message.text === getLanguagePrompt()" class="language-selector-container">
+  <mat-form-field appearance="outline" class="language-select-field">
+   <mat-label>Select Language</mat-label>
+           <mat-select (selectionChange)="selectLanguage($event.value)" [disabled]="isLanguageSelected || isLoading">
+   <mat-option *ngFor="let lang of availableLanguages" [value]="lang.code">
+    {{ lang.name }}
+   </mat-option>
+   </mat-select>
+  </mat-form-field>
+  </div>
+   </div>
+ </div>
+
+ <div *ngIf="isLoading" class="bot-message">
+ <div class="message-bubble loading-dots">...</div>
+ </div>
+</div>
+
+<div class="input-area">
+ <input 
+ placeholder="Write your question here..." 
+ [(ngModel)]="userQuestion" 
+ (keyup.enter)="sendMessage()"
+ [disabled]="isLoading">
+ <button class="send-btn" (click)="sendMessage()" [disabled]="!userQuestion || isLoading">
+ <mat-icon>send</mat-icon>
+ </button>
+</div>
+
+</div>

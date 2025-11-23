@@ -263,5 +263,13 @@
     "Q3_ANSWER": "De Principles for Responsible Investment van de Verenigde Naties (PRI) is een internationaal netwerk van financiële instellingen dat de integratie van milieu-, sociale en governance (ESG)-aspecten in investeringsbeslissingen bevordert. De PRI-rapportage is het grootste wereldwijde project op het gebied van verantwoord beleggen. Ondertekenaars moeten jaarlijks rapporteren over hun verantwoorde beleggingsactiviteiten en zes principes volgen om een duurzamer wereldwijd financieel systeem te bevorderen.",
     "Q4_TITLE": "Waarom Scope 1, 2 en 3 emissies meten?",
     "Q4_ANSWER": "Er zijn verschillende voordelen verbonden aan het meten en rapporteren van emissies op verschillende niveaus. Bedrijven kunnen deze informatie gebruiken om met belanghebbenden te communiceren en mogelijkheden te identificeren om de efficiëntie van middelen in hun processen en toeleveringsketen te verhogen. Door hun emissie voetafdruk te analyseren en hun belangrijkste drijfveren te begrijpen, kunnen bedrijven ook innovatie bevorderen, zoals de ontwikkeling van nieuwe producten, diensten of bedrijfsmodellen. Voor veel bedrijven vertegenwoordigen Scope 3-emissies de meest significante impact. Ze zijn echter veel uitdagender om te meten, omdat ze informatie vereisen over emissies langs de gehele waardeketen."
+  },
+  "ChatBOT": {
+    "GREETING_MSG": "Hallo! 👋 Ik ben hier om u te helpen de perfecte ESG-gegevens voor uw analyse te vinden.",
+    "ASSISTANT_MSG": "Welkom! Ik ben uw ESG Virtuele Assistent. Hoe kan ik u helpen?",
+    "LANG_PROMPT": "Selecteer uw voorkeurstaal om het gesprek te beginnen.",
+    "SELECT_LANG_CONFIRM": "U heeft {{language}} succesvol geselecteerd. U kunt nu vragen stellen over ESG-gegevens.",
+    "FALLBACK_LANG_SELECT": "Selecteer een taal uit de lijst voordat u een vraag stelt.",
+    "FALLBACK_API_ERROR": "Sorry, er is een fout opgetreden bij het ophalen van het antwoord."
   }
 }
